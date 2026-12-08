@@ -1,0 +1,140 @@
+Result: proportion of protein-term pairs unannotated at baseline that gained an experimental positive annotation during follow-up
+        起点未注释的蛋白–术语对，在随访期内获得实验阳性注释的比例
+universe = gpi; t0 = gaf_t0; t1 = gaf_t1noUPEXP; primary window 3..300
+ontology: 42,769 non-obsolete terms; edges used 74,998; cross-namespace edges dropped 0; roots ['GO:0003674', 'GO:0005575', 'GO:0008150']
+GPI canonical entries 20,595; baseline-GAF proteins 19,635; baseline-GAF proteins not in the GPI 0; GPI entries absent from the baseline GAF 960
+universe: 20,595 proteins
+  baseline lines outside the universe 0
+  follow-up proteins outside the universe 51 (225 lines, ignored)
+  universe proteins with no follow-up line at all 964 (retired, merged or demoted accessions would show here)
+follow-up experimental lines 415,747; mapped to the baseline ontology 414,722; dropped 1,025 ({'absent_from_ontology': 1025}), covering 655 protein-term pairs
+propagated pairs: any t0 1,766,332; non-IEA t0 1,378,548; experimental t0 820,039; experimental t1 847,803 (dated after t0 287,443); NOT t1 (downward) 49,868
+  BP: proteins with an annotation in the namespace 17,727 (of which ND only 211); experimental 10,038; >=3 exp terms 5,270; >=10 1,075
+  MF: proteins with an annotation in the namespace 18,185 (of which ND only 174); experimental 14,660; >=3 exp terms 5,130; >=10 303
+  CC: proteins with an annotation in the namespace 18,905 (of which ND only 104); experimental 11,972; >=3 exp terms 6,031; >=10 323
+term set primary_3_300: 14,233 terms ({'BP': 10244, 'MF': 2631, 'CC': 1358})
+term set all_nonroot: 22,274 terms ({'BP': 15213, 'MF': 5076, 'CC': 1985})
+
+==== main analysis: named rules, primary term set, primary baseline ====
+
+[primary_3_300 | baseline primary | rule SB]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP         10,696/181,266,707     0.00006          437/29,379,792        0.00001  0.139   0.25      0.039
+  MF          2,250/47,783,340      0.00005           71/6,340,710         0.00001  0.117   0.24      0.031
+  CC          1,645/25,627,765      0.00006           59/2,295,020         0.00003  0.082   0.40      0.035
+  all        14,591/254,677,812     0.00006          567/38,015,522        0.00001  0.130   0.26      0.037
+  proteins O/U 19,635/3,963; terms with O/U pairs 14,233/14,233 of 14,233; gains with only pre-t0-dated support O/U 936/18; NOT at t1 O/U 19,873/195
+
+[primary_3_300 | baseline primary | rule SIB]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP          3,118/6,435,898       0.00048        8,015/204,210,601       0.00004  0.969   0.08      0.720
+  MF            745/2,475,968       0.00030        1,576/51,648,082        0.00003  0.954   0.10      0.679
+  CC            854/4,183,371       0.00020          850/23,739,414        0.00004  0.850   0.18      0.499
+  all         4,717/13,095,237      0.00036       10,441/279,598,097       0.00004  0.955   0.10      0.689
+  proteins O/U 18,931/20,595; terms with O/U pairs 13,934/14,233 of 14,233; gains with only pre-t0-dated support O/U 252/702; NOT at t1 O/U 2,792/17,276; SIB terms with no eligible pair 299
+
+==== sensitivity ====
+
+[primary_3_300 | baseline primary | rule SB-exp]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP          8,652/102,553,708     0.00008        2,481/108,092,791       0.00002  0.513   0.27      0.223
+  MF          2,050/38,516,375      0.00005          271/15,607,675        0.00002  0.288   0.33      0.117
+  CC          1,374/16,219,548      0.00008          330/11,703,237        0.00003  0.419   0.33      0.194
+  all        12,076/157,289,631     0.00008        3,082/135,403,703       0.00002  0.463   0.30      0.203
+  proteins O/U 16,083/12,289; terms with O/U pairs 14,233/14,233 of 14,233; gains with only pre-t0-dated support O/U 852/102; NOT at t1 O/U 18,097/1,971
+
+[primary_3_300 | baseline primary | rule D3]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP          6,033/53,773,579      0.00011        5,100/156,872,920       0.00003  0.745   0.29      0.458
+  MF          1,019/13,464,953      0.00008        1,302/40,659,097        0.00003  0.751   0.42      0.561
+  CC            861/8,162,861       0.00011          843/19,759,924        0.00004  0.708   0.40      0.495
+  all         7,913/75,401,393      0.00010        7,245/217,291,941       0.00003  0.742   0.32      0.478
+  proteins O/U 9,029/18,304; terms with O/U pairs 14,233/14,233 of 14,233; gains with only pre-t0-dated support O/U 581/373; NOT at t1 O/U 11,103/8,965
+
+[primary_3_300 | baseline primary | rule D10]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP          2,547/10,918,847      0.00023        8,586/199,727,652       0.00004  0.948   0.18      0.771
+  MF            130/792,858         0.00016        2,191/53,331,192        0.00004  0.985   0.25      0.944
+  CC             89/434,620         0.00020        1,615/27,488,165        0.00006  0.984   0.29      0.948
+  all         2,766/12,146,325      0.00023       12,392/280,547,009       0.00004  0.959   0.19      0.818
+  proteins O/U 1,294/20,521; terms with O/U pairs 14,233/14,233 of 14,233; gains with only pre-t0-dated support O/U 223/731; NOT at t1 O/U 2,411/17,657
+
+[all_nonroot | baseline primary | rule SB]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP         27,560/268,560,534     0.00010        1,967/43,630,884        0.00005  0.140   0.44      0.067
+  MF          5,603/92,062,729      0.00006          431/12,233,160        0.00004  0.117   0.58      0.071
+  CC          8,061/37,179,558      0.00022          848/3,354,650         0.00025  0.083   1.17      0.095
+  all        41,224/397,802,821     0.00010        3,246/59,218,694        0.00005  0.130   0.53      0.073
+  proteins O/U 19,635/3,963; terms with O/U pairs 22,274/22,274 of 22,274; gains with only pre-t0-dated support O/U 2,496/99; NOT at t1 O/U 29,895/281
+
+[all_nonroot | baseline primary | rule SB-exp]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP         21,146/151,833,372     0.00014        8,381/160,358,046       0.00005  0.514   0.38      0.284
+  MF          4,849/74,203,870      0.00007        1,185/30,092,019        0.00004  0.289   0.60      0.196
+  CC          5,571/23,486,914      0.00024        3,338/17,047,294        0.00020  0.421   0.83      0.375
+  all        31,566/249,524,156     0.00013       12,904/207,497,359       0.00006  0.454   0.49      0.290
+  proteins O/U 16,083/12,289; terms with O/U pairs 22,274/22,274 of 22,274; gains with only pre-t0-dated support O/U 2,243/352; NOT at t1 O/U 27,156/3,020
+
+[all_nonroot | baseline primary | rule SIB]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP          9,713/9,868,127       0.00098       19,814/302,323,291       0.00007  0.968   0.07      0.671
+  MF          2,318/3,611,812       0.00064        3,716/100,684,077       0.00004  0.965   0.06      0.616
+  CC          4,737/6,314,199       0.00075        4,172/34,220,009        0.00012  0.844   0.16      0.468
+  all        16,768/19,794,138      0.00085       27,702/437,227,377       0.00006  0.957   0.07      0.623
+  proteins O/U 18,933/20,595; terms with O/U pairs 21,556/22,274 of 22,274; gains with only pre-t0-dated support O/U 914/1,681; NOT at t1 O/U 4,295/25,881; SIB terms with no eligible pair 718
+
+[all_nonroot | baseline primary | rule D3]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP         13,937/79,541,427      0.00018       15,590/232,649,991       0.00007  0.745   0.38      0.528
+  MF          2,230/25,928,063      0.00009        3,804/78,367,826        0.00005  0.751   0.56      0.630
+  CC          2,782/11,796,887      0.00024        6,127/28,737,321        0.00021  0.709   0.90      0.688
+  all        18,949/117,266,377     0.00016       25,521/339,755,138       0.00008  0.743   0.46      0.574
+  proteins O/U 9,029/18,304; terms with O/U pairs 22,273/22,274 of 22,274; gains with only pre-t0-dated support O/U 1,582/1,013; NOT at t1 O/U 16,289/13,887
+
+[all_nonroot | baseline primary | rule D10]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP          4,928/16,114,121      0.00031       24,599/296,077,297       0.00008  0.948   0.27      0.833
+  MF            284/1,525,660       0.00019        5,750/102,770,229       0.00006  0.985   0.30      0.953
+  CC            218/624,040         0.00035        8,691/39,910,168        0.00022  0.985   0.62      0.976
+  all         5,430/18,263,821      0.00030       39,040/438,757,694       0.00009  0.960   0.30      0.878
+  proteins O/U 1,294/20,521; terms with O/U pairs 22,272/22,274 of 22,274; gains with only pre-t0-dated support O/U 513/2,082; NOT at t1 O/U 3,400/26,776
+
+[primary_3_300 | baseline variant | rule SB]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP         15,065/181,467,192     0.00008          437/29,379,792        0.00001  0.139   0.18      0.028
+  MF          4,220/47,812,535      0.00009           71/6,340,710         0.00001  0.117   0.13      0.017
+  CC          2,451/25,653,884      0.00010           59/2,295,020         0.00003  0.082   0.27      0.024
+  all        21,736/254,933,611     0.00009          567/38,015,522        0.00001  0.130   0.17      0.025
+  proteins O/U 19,635/3,963; terms with O/U pairs 14,233/14,233 of 14,233; gains with only pre-t0-dated support O/U 1,302/18; NOT at t1 O/U 20,057/195
+
+[primary_3_300 | baseline variant | rule SB-exp]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP         11,503/102,701,076     0.00011        3,999/108,145,908       0.00004  0.513   0.33      0.258
+  MF          3,545/38,538,260      0.00009          746/15,614,985        0.00005  0.288   0.52      0.174
+  CC          1,973/16,238,870      0.00012          537/11,710,034        0.00005  0.419   0.38      0.214
+  all        17,021/157,478,206     0.00011        5,282/135,470,927       0.00004  0.462   0.36      0.237
+  proteins O/U 16,083/12,289; terms with O/U pairs 14,233/14,233 of 14,233; gains with only pre-t0-dated support O/U 1,148/172; NOT at t1 O/U 18,247/2,005
+
+[primary_3_300 | baseline variant | rule SIB]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP          6,767/6,565,400       0.00103        8,735/204,281,584       0.00004  0.969   0.04      0.563
+  MF          2,484/2,499,414       0.00099        1,807/51,653,831        0.00003  0.954   0.04      0.421
+  CC          1,573/4,203,961       0.00037          937/23,744,943        0.00004  0.850   0.11      0.373
+  all        10,824/13,268,775      0.00082       11,479/279,680,358       0.00004  0.955   0.05      0.515
+  proteins O/U 18,931/20,595; terms with O/U pairs 14,164/14,233 of 14,233; gains with only pre-t0-dated support O/U 475/845; NOT at t1 O/U 2,969/17,283; SIB terms with no eligible pair 69
+
+[primary_3_300 | baseline variant | rule D3]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP          7,900/53,878,740      0.00015        7,602/156,968,244       0.00005  0.744   0.33      0.490
+  MF          1,453/13,472,911      0.00011        2,838/40,680,334        0.00007  0.751   0.65      0.661
+  CC          1,196/8,174,721       0.00015        1,314/19,774,183        0.00007  0.708   0.45      0.524
+  all        10,549/75,526,372      0.00014       11,754/217,422,761       0.00005  0.742   0.39      0.527
+  proteins O/U 9,029/18,304; terms with O/U pairs 14,233/14,233 of 14,233; gains with only pre-t0-dated support O/U 768/552; NOT at t1 O/U 11,165/9,087
+
+[primary_3_300 | baseline variant | rule D10]
+  ns              O: gained/pairs    prop_O              U: gained/pairs    prop_U      W    U/O gains in U
+  BP          3,285/10,961,509      0.00030       12,217/199,885,475       0.00006  0.948   0.20      0.788
+  MF            164/793,603         0.00021        4,127/53,359,642        0.00008  0.985   0.37      0.962
+  CC            104/436,041         0.00024        2,406/27,512,863        0.00009  0.984   0.37      0.959
+  all         3,553/12,191,153      0.00029       18,750/280,757,980       0.00007  0.958   0.23      0.841
+  proteins O/U 1,294/20,521; terms with O/U pairs 14,233/14,233 of 14,233; gains with only pre-t0-dated support O/U 244/1,076; NOT at t1 O/U 2,432/17,820

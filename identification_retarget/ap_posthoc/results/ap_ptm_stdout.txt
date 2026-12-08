@@ -1,0 +1,14 @@
+PTM point gate: max |difference| from results_scope_review_perrun.tsv 4.84e-13
+passed True
+max point difference 4.838e-13
+max relative difference of split-mean intervals 4.106e-06
+additional per-split checks (n_proteins, reversal_fraction, intervals of W_R, delta_O, delta_U, delta_R): all equal
+replicates without O (no recorded counterpart): 1 in total, max 1 in one split
+phosphorylation_st   dAP_O +0.0704 [+0.0618, +0.0791]  dAP_target -0.1395 [-0.1513, -0.1267]  G_AP -0.2100  |  dAUROC_O +0.0312  dAUROC_target -0.0266  |  splits with same sign O/target: AP 0/3, AUROC 0/3
+phosphorylation_y    dAP_O +0.1122 [+0.0903, +0.1321]  dAP_target +0.0126 [-0.0062, +0.0335]  G_AP -0.0996  |  dAUROC_O +0.0480  dAUROC_target +0.0149  |  splits with same sign O/target: AP 2/3, AUROC 3/3
+ubiquitination_k     dAP_O +0.1369 [+0.1227, +0.1502]  dAP_target -0.0310 [-0.0419, -0.0193]  G_AP -0.1680  |  dAUROC_O +0.0453  dAUROC_target -0.0114  |  splits with same sign O/target: AP 0/3, AUROC 0/3
+sumoylation_k        dAP_O +0.1032 [+0.0751, +0.1317]  dAP_target -0.1109 [-0.1258, -0.0929]  G_AP -0.2142  |  dAUROC_O +0.0355  dAUROC_target -0.0663  |  splits with same sign O/target: AP 0/3, AUROC 0/3
+acetylation_k        dAP_O +0.1283 [+0.0936, +0.1667]  dAP_target -0.1959 [-0.2082, -0.1834]  G_AP -0.3242  |  dAUROC_O +0.0273  dAUROC_target -0.1776  |  splits with same sign O/target: AP 0/3, AUROC 0/3
+methylation_k        dAP_O +0.1402 [+0.0758, +0.3214]  dAP_target -0.2207 [-0.2447, -0.1951]  G_AP -0.3609  |  dAUROC_O +0.0729  dAUROC_target -0.2488  |  splits with same sign O/target: AP 1/3, AUROC 0/3
+methylation_r        dAP_O +0.2042 [+0.1339, +0.2921]  dAP_target -0.2252 [-0.2529, -0.1947]  G_AP -0.4294  |  dAUROC_O +0.0622  dAUROC_target -0.2238  |  splits with same sign O/target: AP 0/3, AUROC 0/3
+glycosylation_n      dAP_O +0.1084 [+0.0703, +0.1419]  dAP_target -0.1517 [-0.1813, -0.1221]  G_AP -0.2601  |  dAUROC_O +0.0158  dAUROC_target -0.0666  |  splits with same sign O/target: AP 0/3, AUROC 0/3

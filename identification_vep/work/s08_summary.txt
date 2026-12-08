@@ -1,0 +1,28 @@
+Newly benign cohort records (baseline VUS >=1 star, B/LB >=1 star at follow-up): 4,294 (O 1, U 4,293)
+   O: in the 2026 target negatives 1; not in the target (dropouts) 0
+   U: in the 2026 target negatives 4,289; not in the target (dropouts) 4
+orientation pg_BayesDel (addAF)    Spearman with REVEL +0.921 -> +1
+orientation pg_BayesDel (noAF)     Spearman with REVEL +0.944 -> +1
+orientation ESM1b_comb             Spearman with REVEL -0.775 -> -1
+
+== pg_BayesDel (addAF) vs pg_BayesDel (noAF): positives scored by both 25,387
+   checks: D_target +0.022648 (s04 +0.022648); D_O(R1) +0.015487 (s04 +0.015487)
+   reference: Delta_O (R1) +0.0155 [+0.0135, +0.0177]; Delta_target +0.0226; Delta_VUS (s05) +0.0034 [+0.0015, +0.0054]
+   newly benign O  : 0 negatives in 0 genes; below the minimum (100 negatives, 20 genes): counts only
+   newly benign U  : 4 negatives in 4 genes; below the minimum (100 negatives, 20 genes): counts only
+   newly benign all: 4 negatives in 4 genes; below the minimum (100 negatives, 20 genes): counts only
+
+== am vs ESM1b_comb: positives scored by both 32,521
+   checks: D_target +0.033539 (s04 +0.033539); D_O(R1) +0.033181 (s04 +0.033181)
+   reference: Delta_O (R1) +0.0332 [+0.0290, +0.0380]; Delta_target +0.0335; Delta_VUS (s05) +0.0243 [+0.0172, +0.0321]
+   newly benign O  : 0 negatives in 0 genes; below the minimum (100 negatives, 20 genes): counts only
+   newly benign U  : 15 negatives in 14 genes; below the minimum (100 negatives, 20 genes): counts only
+   newly benign all: 15 negatives in 14 genes; below the minimum (100 negatives, 20 genes): counts only
+
+== am vs revel: positives scored by both 59,577
+   checks: D_target -0.008761 (s04 -0.008761); D_O(R1) -0.008133 (s04 -0.008133)
+   reference: Delta_O (R1) -0.0081 [-0.0106, -0.0059]; Delta_target -0.0088; Delta_VUS (s05) -0.0101 [-0.0134, -0.0070]
+   newly benign O  : 1 negatives in 1 genes; below the minimum (100 negatives, 20 genes): counts only
+   newly benign U  : 4,152 negatives in 716 genes; AUROC A 0.9287, B 0.9446; Delta_new -0.0159 [-0.0238, -0.0079]
+   newly benign all: 4,153 negatives in 717 genes; AUROC A 0.9287, B 0.9446; Delta_new -0.0159 [-0.0237, -0.0079]
+   label (all newly benign vs R1's Delta_O): amplification

@@ -1,0 +1,37 @@
+go_id	name	ns	n_any0	baseline_exp
+GO:0052547	regulation of peptidase activity	BP	238	210
+GO:0033674	positive regulation of kinase activity	BP	261	201
+GO:0043122	regulation of canonical NF-kappaB signal transduction	BP	277	199
+GO:0051098	regulation of binding	BP	232	196
+GO:0052548	regulation of endopeptidase activity	BP	216	191
+GO:0045860	positive regulation of protein kinase activity	BP	245	188
+GO:0030336	negative regulation of cell migration	BP	288	185
+GO:0042326	negative regulation of phosphorylation	BP	285	183
+GO:0045089	positive regulation of innate immune response	BP	278	183
+GO:1901873	regulation of post-translational protein modification	BP	275	183
+GO:1901342	regulation of vasculature development	BP	290	177
+GO:0010632	regulation of epithelial cell migration	BP	227	175
+GO:0090575	RNA polymerase II transcription regulator complex	CC	256	186
+GO:0005840	ribosome	CC	242	181
+GO:0035770	ribonucleoprotein granule	CC	271	161
+GO:0044391	ribosomal subunit	CC	194	154
+GO:0000793	condensed chromosome	CC	280	153
+GO:0045121	membrane raft	CC	287	153
+GO:0098857	membrane microdomain	CC	288	153
+GO:0030496	midbody	CC	205	151
+GO:0001650	fibrillar center	CC	150	148
+GO:0036464	cytoplasmic ribonucleoprotein granule	CC	254	148
+GO:0072686	mitotic spindle	CC	184	145
+GO:0000775	chromosome, centromeric region	CC	243	144
+GO:0016757	glycosyltransferase activity	MF	268	184
+GO:0003713	transcription coactivator activity	MF	281	177
+GO:0008514	organic anion transmembrane transporter activity	MF	258	170
+GO:0016747	acyltransferase activity, transferring groups other than amino-acyl groups	MF	225	168
+GO:0042393	histone binding	MF	251	162
+GO:0140097	catalytic activity, acting on DNA	MF	253	154
+GO:0016791	phosphatase activity	MF	273	152
+GO:0015291	secondary active transmembrane transporter activity	MF	286	151
+GO:0035091	phosphatidylinositol binding	MF	277	151
+GO:0016741	transferase activity, transferring one-carbon groups	MF	220	149
+GO:0001664	G protein-coupled receptor binding	MF	290	148
+GO:0140030	modification-dependent protein binding	MF	185	146

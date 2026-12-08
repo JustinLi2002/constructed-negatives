@@ -1,0 +1,9 @@
+item	file	url	http_code	bytes	seconds	finished_utc
+1	clinvar/clinvar.vcf.gz.md5	https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar.vcf.gz.md5	200	132	0	2026-12-01T17:25:37Z
+1	clinvar/clinvar.vcf.gz	https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar.vcf.gz	200	201641562	6	2026-12-01T17:25:43Z
+3	esm1b_benchmark/ClinVar_gnomAD_benchmark_with_predictions.csv	https://raw.githubusercontent.com/ntranoslab/esm-variants/main/benchmarks/ClinVar_gnomAD_benchmark_with_predictions.csv	200	13087616	1	2026-12-01T17:25:44Z
+4	proteingym_clinical/clinical_ProteinGym_substitutions.zip	https://marks.hms.harvard.edu/proteingym/ProteinGym_v1.3/clinical_ProteinGym_substitutions.zip	200	3356697	1	2026-12-01T17:25:45Z
+5	proteingym_scores/zero_shot_clinical_substitutions_scores.zip	https://marks.hms.harvard.edu/proteingym/ProteinGym_v1.3/zero_shot_clinical_substitutions_scores.zip	200	13241411	1	2026-12-01T17:25:46Z
+2	alphamissense/AlphaMissense_hg38.tsv.gz	https://storage.googleapis.com/dm_alphamissense/AlphaMissense_hg38.tsv.gz	200	642961469	8	2026-12-01T17:25:54Z
+6	revel/revel-v1.3_all_chromosomes.zip	https://zenodo.org/api/records/7072866/files/revel-v1.3_all_chromosomes.zip/content	403	NA	1	2026-12-01T17:25:56Z
+6	revel/revel-v1.3_all_chromosomes.zip	https://zenodo.org/records/7072866/files/revel-v1.3_all_chromosomes.zip?download=1	200	667102707	retry	2026-12-01T17:31:43Z

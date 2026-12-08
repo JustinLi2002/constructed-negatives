@@ -1,0 +1,53 @@
+Declared target: 62,707 positives, 148,401 negatives (>=1 star missense SNVs, ClinVar 2026-11-29)
+Genes: 15,058 in the target; Mendelian genes listed: 4,545
+Negatives by frequency stratum k (k0 unobserved ... k5 > 5%): k0=70,603, k1=19,918, k2=21,946, k3=22,078, k4=7,955, k5=5,901
+Positives by frequency stratum k: k0=55,811, k1=5,381, k2=1,414, k3=94, k4=6, k5=1
+
+Excluded share W of the full target negatives:
+  R1 common-variant benign (O = AF > 1%): W = 0.9066  (U = 134,545, O = 13,856)
+  R2 benign >= 2 stars (U = 1 star): W = 0.7082  (U = 105,104, O = 43,297)
+  R3 CAGI6 (O = AF <= 5% in a Mendelian gene): W = 0.4293  (U = 63,710, O = 84,691)
+
+Coverage on the target (positives / negatives with a score):
+  AlphaMissense                     59,732 / 137,404
+  REVEL (Zenodo)                    62,282 / 144,619
+  ESM1b (ESM1b table)               21,783 /  19,770
+  EVE (ESM1b table)                 20,677 /  13,375
+  ClinPred (ProteinGym)             25,363 /  20,997
+  DANN (ProteinGym)                 25,387 /  21,085
+  MutationTaster (ProteinGym)       25,329 /  20,977
+  CADD (ProteinGym)                 25,400 /  21,124
+  FATHMM (ProteinGym)               22,510 /  18,534
+  LRT (ProteinGym)                  24,514 /  19,579
+  LIST-S2 (ProteinGym)              19,607 /  16,037
+  PrimateAI (ProteinGym)            25,135 /  20,835
+  MutPred (ProteinGym)              22,749 /   8,740
+  MutationAssessor (ProteinGym)     22,627 /  18,796
+  SIFT4G (ProteinGym)               23,565 /  19,727
+  SIFT (ProteinGym)                 22,113 /  18,552
+  PolyPhen2 (HDIV) (ProteinGym)     22,017 /  18,859
+  MPC (ProteinGym)                  17,253 /  14,335
+  Provean (ProteinGym)              22,340 /  18,617
+  DEOGEN2 (ProteinGym)              21,520 /  18,609
+  PolyPhen2 (HVAR) (ProteinGym)     22,017 /  18,859
+  gMVP (ProteinGym)                 17,321 /  15,383
+  VARITY (R) (ProteinGym)           21,211 /  18,183
+  VARITY (ER) (ProteinGym)          21,211 /  18,183
+  BayesDel (addAF) (ProteinGym)     25,387 /  21,085
+  BayesDel (noAF) (ProteinGym)      25,387 /  21,085
+  REVEL (ProteinGym)                21,816 /  18,697
+  VEST4 (ProteinGym)                23,301 /  19,563
+  MetaRNN (ProteinGym)              25,399 /  21,124
+  TranceptEVE_L (ProteinGym)        25,401 /  21,125
+  GEMME (ProteinGym)                25,401 /  21,125
+  EVE (ProteinGym)                  25,401 /  21,125
+  ESM1b (ProteinGym)                25,401 /  21,125
+  PoET (ProteinGym)                 25,401 /  21,125
+R1 U benign with >=3 predictors (AlphaMissense/REVEL/ESM1b/EVE): 22,725 variants in 3,014 genes
+R1 U benign with >=3 predictors (any of the 31+ sources): 22,725 variants in 3,014 genes
+
+Same predictor, two sources (rows with both):
+  ESM1b ProteinGym vs ESM1b table: n=24,418, Pearson +0.9996, Spearman +0.9996, equal within 1e-3: 0.675, equal to minus: 0.000
+  EVE ProteinGym vs ESM1b table: n=21,511, Pearson +0.0099, Spearman -0.8627, equal within 1e-3: 0.000, equal to minus: 0.000
+  REVEL ProteinGym vs Zenodo: n=40,513, Pearson +0.9994, Spearman +0.9993, equal within 1e-3: 0.985, equal to minus: 0.000
+ProteinGym label agrees with the current ClinVar class: 46,515 of 46,526

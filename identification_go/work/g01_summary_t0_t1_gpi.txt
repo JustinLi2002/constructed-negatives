@@ -1,0 +1,65 @@
+ontology data/go_obo_20231115/go-basic.obo
+  header: {'format-version': '1.2', 'data-version': 'releases/2023-11-15', 'ontology': 'go'}
+  terms: 47,658 stanzas; non-obsolete by namespace {'BP': 27473, 'MF': 11235, 'CC': 4061}; obsolete 4,889
+  edges: 74,998 ({'is_a': 68218, 'part_of': 6780}); cross-namespace 0; parent missing from file 0; other relationship lines (ignored) 8,456
+
+GAF t0: data/goa_220/goa_human.gaf.220.gz
+  !gaf-version: 2.2
+  !date-generated: 2023-12-04 08:31
+  !generated-by: UniProt
+  !go-version: http://purl.obolibrary.org/obo/go/releases/2023-11-06/extensions/go-plus.owl
+  data lines 635,888; malformed lines skipped 0
+  db: {'UniProtKB': 635888}
+  first taxon: {'taxon:9606': 635888}
+  object type: {'protein': 635888}
+  kept (UniProtKB, taxon 9606): 635,888; dropped 0
+  NOT lines 1,301
+  relations: {'enables': 293809, 'involved_in': 156951, 'located_in': 147707, 'is_active_in': 18016, 'part_of': 13909, 'acts_upstream_of_or_within': 2506, 'colocalizes_with': 1220, 'contributes_to': 1155, 'acts_upstream_of': 450, 'acts_upstream_of_positive_effect': 92, 'acts_upstream_of_or_within_positive_effect': 37, 'acts_upstream_of_negative_effect': 25, 'acts_upstream_of_or_within_negative_effect': 11}
+  evidence: {'IPI': 220353, 'TAS': 97863, 'IDA': 96853, 'IEA': 71658, 'IBA': 61919, 'ISS': 29747, 'IMP': 25845, 'NAS': 12714, 'HDA': 9421, 'IGI': 1981, 'ND': 1696, 'IC': 1481, 'ISA': 1439, 'EXP': 981, 'IEP': 940, 'RCA': 471, 'ISO': 328, 'HMP': 128, 'HEP': 43, 'IKR': 24, 'ISM': 3}
+  GO id mapping (lines): {'direct': 635881, 'obsolete_unmapped': 5, 'replaced_by': 2}
+  GO id mapping (distinct ids): {'direct': 18676, 'replaced_by': 1, 'obsolete_unmapped': 3}
+  aspect column disagrees with ontology namespace after mapping: 0 lines
+  distinct proteins 19,635; with an isoform in gp_form 0 lines
+  dates: min 20000322, max 20231130, missing 0
+
+GAF t1: data/goa_248_current/goa_human.gaf.gz
+  !gaf-version: 2.2
+  !date-generated: 2026-11-30 11:11
+  !generated-by: UniProt
+  !go-version: http://purl.obolibrary.org/obo/go/releases/2026-11-29/extensions/go-plus.owl
+  data lines 831,772; malformed lines skipped 0
+  db: {'UniProtKB': 831772}
+  first taxon: {'taxon:9606': 831772}
+  object type: {'protein': 831772}
+  kept (UniProtKB, taxon 9606): 831,772; dropped 0
+  NOT lines 1,299
+  relations: {'enables': 382578, 'located_in': 215815, 'involved_in': 177498, 'is_active_in': 25976, 'part_of': 23497, 'acts_upstream_of_or_within': 2712, 'contributes_to': 1594, 'colocalizes_with': 1313, 'acts_upstream_of': 577, 'acts_upstream_of_positive_effect': 120, 'acts_upstream_of_or_within_positive_effect': 46, 'acts_upstream_of_negative_effect': 32, 'acts_upstream_of_or_within_negative_effect': 14}
+  evidence: {'IPI': 267662, 'IEA': 163636, 'TAS': 110694, 'IDA': 107879, 'IBA': 68829, 'ISS': 34978, 'IMP': 26398, 'NAS': 19115, 'EXP': 15305, 'HDA': 9421, 'IGI': 1946, 'IC': 1537, 'ISA': 1440, 'HTP': 1130, 'IEP': 925, 'RCA': 426, 'ND': 266, 'HMP': 92, 'HEP': 42, 'IKR': 30, 'ISO': 18, 'ISM': 3}
+  GO id mapping (lines): {'direct': 829499, 'absent_from_ontology': 2245, 'replaced_by': 19, 'obsolete_unmapped': 9}
+  GO id mapping (distinct ids): {'direct': 17518, 'absent_from_ontology': 315, 'replaced_by': 3, 'obsolete_unmapped': 2}
+  aspect column disagrees with ontology namespace after mapping: 1 lines
+  distinct proteins 19,682; with an isoform in gp_form 0 lines
+  dates: min 20000322, max 20261124, missing 0
+
+GPI: data/goa_gpi_220/goa_human.gpi.220.gz
+  !gpi-version: 1.2
+  !
+  !The set of protein accessions included in this file is based on UniProt reference proteomes, which provide one protein per gene.
+  !They include the protein sequences annotated in Swiss-Prot or the longest TrEMBL transcript if there is no Swiss-Prot record.
+  !Protein accessions are represented in this file even if there is no associated GO annotation.
+  !
+  !Columns:
+  !
+  !   name                   required? cardinality   GAF column #  Example content
+  !   DB                     required  1             1             UniProtKB
+  !   DB_Object_ID           required  1             2/17          Q4VCS5-1
+  !   DB_Object_Symbol       required  1             3             AMOT
+  !   DB_Object_Name         optional  0 or greater  10            Angiomotin
+  !   DB_Object_Synonym(s)   optional  0 or greater  11            AMOT|KIAA1071
+  !   DB_Object_Type         required  1             12            protein
+  data lines 20,595; columns per line {10: 20595}; version 1.2
+  db: {'UniProtKB': 20595}
+  type: {'protein': 20595}
+  taxon: {'taxon:9606': 20595}
+  db_subset: {'Swiss-Prot': 20336, 'TrEMBL': 259}
+  canonical UniProtKB human entries (no parent, no isoform suffix): 20,595

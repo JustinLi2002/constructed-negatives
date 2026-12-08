@@ -1,0 +1,9 @@
+{
+  "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz",
+  "snapshot": "2026-12-01",
+  "bytes": 293682115,
+  "sha256": "fc8eb0b25edce119663be8cb55cf9e799f3cce10745ec2de13b448fef3a3334a",
+  "human_rows": 3354987,
+  "unique_human_gene_pmid_pairs": 3354987,
+  "linked_genes": 163294
+}

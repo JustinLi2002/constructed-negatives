@@ -1,0 +1,11 @@
+ClinVar records read: 4,621,475
+missense SNV records: 2,595,709
+Mendelian genes (single-gene P/LP, >=1 star, any variant type): 4,545
+
+class x stars (missense SNVs):
+  P     total=   73,192  0*=10,485  1*=36,462  2*=22,635  3*=3,602  4*=8
+  B     total=  154,557  0*=6,156  1*=105,104  2*=41,716  3*=1,581
+  VUS   total=2,182,138  0*=23,125  1*=1,850,102  2*=305,840  3*=3,071
+  CONF  total=  123,485  0*=210  1*=123,273  3*=2
+  OTHER total=    5,129  0*=4,649  1*=204  2*=201  3*=53  4*=22
+  NONE  total=   57,208  0*=57,208

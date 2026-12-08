@@ -1,0 +1,187 @@
+rule	region	predictor	rank	lo	hi
+R1	O	am	17.0	13.0	22.0
+R1	O	pg_ClinPred	2.0	1.0	2.0
+R1	O	pg_DANN	27.0	23.0	27.0
+R1	O	pg_MutationTaster	23.0	16.975	27.0
+R1	O	pg_CADD	10.0	6.0	13.024999999999977
+R1	O	pg_FATHMM	29.0	28.0	31.0
+R1	O	pg_LRT	31.0	28.0	31.0
+R1	O	pg_LIST-S2	22.0	16.0	25.0
+R1	O	pg_PrimateAI	28.0	27.0	30.0
+R1	O	pg_MutPred	14.0	10.0	20.0
+R1	O	pg_MutationAssessor	25.0	22.0	27.0
+R1	O	pg_SIFT4G	21.0	16.0	25.0
+R1	O	pg_SIFT	24.0	19.0	27.0
+R1	O	pg_PolyPhen2 (HDIV)	19.0	15.0	23.0
+R1	O	pg_MPC	30.0	28.0	31.0
+R1	O	pg_Provean	15.0	12.0	19.0
+R1	O	pg_DEOGEN2	11.0	7.0	15.0
+R1	O	pg_PolyPhen2 (HVAR)	20.0	15.0	23.0
+R1	O	pg_gMVP	9.0	7.0	13.0
+R1	O	pg_VARITY (R)	8.0	7.0	12.0
+R1	O	pg_VARITY (ER)	7.0	7.0	10.0
+R1	O	pg_BayesDel (addAF)	3.0	3.0	3.0
+R1	O	pg_BayesDel (noAF)	4.0	4.0	5.0
+R1	O	pg_REVEL	5.0	5.0	6.0
+R1	O	pg_VEST4	6.0	4.0	7.0
+R1	O	pg_MetaRNN	1.0	1.0	2.0
+R1	O	pg_TranceptEVE_L	26.0	20.975	28.0
+R1	O	pg_GEMME	12.0	8.0	14.0
+R1	O	pg_EVE	18.0	13.0	24.0
+R1	O	pg_ESM1b	16.0	13.0	22.0
+R1	O	pg_PoET	13.0	11.0	18.0
+R1	target	am	11.0	10.0	12.0
+R1	target	pg_ClinPred	2.0	2.0	3.0
+R1	target	pg_DANN	27.0	26.0	30.0
+R1	target	pg_MutationTaster	26.0	26.0	27.0
+R1	target	pg_CADD	20.0	16.0	22.0
+R1	target	pg_FATHMM	30.0	26.975	30.0
+R1	target	pg_LRT	28.0	27.0	30.0
+R1	target	pg_LIST-S2	25.0	25.0	25.0
+R1	target	pg_PrimateAI	29.0	27.0	30.0
+R1	target	pg_MutPred	10.0	10.0	13.0
+R1	target	pg_MutationAssessor	17.0	14.0	21.0
+R1	target	pg_SIFT4G	21.0	18.0	22.0
+R1	target	pg_SIFT	24.0	22.0	24.0
+R1	target	pg_PolyPhen2 (HDIV)	22.0	21.0	23.0
+R1	target	pg_MPC	31.0	31.0	31.0
+R1	target	pg_Provean	15.0	13.0	18.0
+R1	target	pg_DEOGEN2	14.0	11.0	18.0
+R1	target	pg_PolyPhen2 (HVAR)	18.0	15.0	20.0
+R1	target	pg_gMVP	8.0	4.0	9.0
+R1	target	pg_VARITY (R)	6.0	4.0	8.0
+R1	target	pg_VARITY (ER)	9.0	6.0	9.0
+R1	target	pg_BayesDel (addAF)	3.0	2.0	3.0
+R1	target	pg_BayesDel (noAF)	5.0	4.0	8.0
+R1	target	pg_REVEL	4.0	4.0	7.0
+R1	target	pg_VEST4	7.0	4.0	9.0
+R1	target	pg_MetaRNN	1.0	1.0	1.0
+R1	target	pg_TranceptEVE_L	23.0	17.0	24.0
+R1	target	pg_GEMME	13.0	11.0	18.0
+R1	target	pg_EVE	16.0	12.0	20.0
+R1	target	pg_ESM1b	19.0	15.0	22.0
+R1	target	pg_PoET	12.0	11.0	17.0
+R2	O	am	10.0	9.0	11.0
+R2	O	pg_ClinPred	2.0	1.0	2.0
+R2	O	pg_DANN	27.0	27.0	29.0
+R2	O	pg_MutationTaster	26.0	25.0	27.0
+R2	O	pg_CADD	16.0	12.0	19.0
+R2	O	pg_FATHMM	30.0	28.0	31.0
+R2	O	pg_LRT	29.0	27.0	30.0
+R2	O	pg_LIST-S2	25.0	24.0	26.0
+R2	O	pg_PrimateAI	28.0	27.0	30.0
+R2	O	pg_MutPred	11.0	10.0	15.0
+R2	O	pg_MutationAssessor	20.0	19.0	22.0
+R2	O	pg_SIFT4G	21.0	20.0	23.0
+R2	O	pg_SIFT	23.0	22.0	24.0
+R2	O	pg_PolyPhen2 (HDIV)	22.0	20.0	23.0
+R2	O	pg_MPC	31.0	30.0	31.0
+R2	O	pg_Provean	17.0	13.0	19.0
+R2	O	pg_DEOGEN2	13.0	11.0	19.0
+R2	O	pg_PolyPhen2 (HVAR)	19.0	16.0	20.0
+R2	O	pg_gMVP	6.0	4.0	9.0
+R2	O	pg_VARITY (R)	8.0	4.0	8.0
+R2	O	pg_VARITY (ER)	9.0	6.0	9.0
+R2	O	pg_BayesDel (addAF)	3.0	3.0	3.0
+R2	O	pg_BayesDel (noAF)	5.0	4.0	8.0
+R2	O	pg_REVEL	4.0	4.0	8.0
+R2	O	pg_VEST4	7.0	4.0	9.0
+R2	O	pg_MetaRNN	1.0	1.0	2.0
+R2	O	pg_TranceptEVE_L	24.0	20.0	25.0
+R2	O	pg_GEMME	14.0	12.0	19.0
+R2	O	pg_EVE	18.0	12.0	19.0
+R2	O	pg_ESM1b	15.0	12.0	19.0
+R2	O	pg_PoET	12.0	11.0	15.0
+R2	target	am	11.0	10.0	12.0
+R2	target	pg_ClinPred	2.0	2.0	3.0
+R2	target	pg_DANN	27.0	26.0	30.0
+R2	target	pg_MutationTaster	26.0	26.0	27.0
+R2	target	pg_CADD	20.0	16.0	22.0
+R2	target	pg_FATHMM	30.0	26.975	30.0
+R2	target	pg_LRT	28.0	27.0	30.0
+R2	target	pg_LIST-S2	25.0	25.0	25.0
+R2	target	pg_PrimateAI	29.0	27.0	30.0
+R2	target	pg_MutPred	10.0	10.0	13.0
+R2	target	pg_MutationAssessor	17.0	14.0	21.0
+R2	target	pg_SIFT4G	21.0	18.0	22.0
+R2	target	pg_SIFT	24.0	22.0	24.0
+R2	target	pg_PolyPhen2 (HDIV)	22.0	21.0	23.0
+R2	target	pg_MPC	31.0	31.0	31.0
+R2	target	pg_Provean	15.0	13.0	18.0
+R2	target	pg_DEOGEN2	14.0	11.0	18.0
+R2	target	pg_PolyPhen2 (HVAR)	18.0	15.0	20.0
+R2	target	pg_gMVP	8.0	4.0	9.0
+R2	target	pg_VARITY (R)	6.0	4.0	8.0
+R2	target	pg_VARITY (ER)	9.0	6.0	9.0
+R2	target	pg_BayesDel (addAF)	3.0	2.0	3.0
+R2	target	pg_BayesDel (noAF)	5.0	4.0	8.0
+R2	target	pg_REVEL	4.0	4.0	7.0
+R2	target	pg_VEST4	7.0	4.0	9.0
+R2	target	pg_MetaRNN	1.0	1.0	1.0
+R2	target	pg_TranceptEVE_L	23.0	17.0	24.0
+R2	target	pg_GEMME	13.0	11.0	18.0
+R2	target	pg_EVE	16.0	12.0	20.0
+R2	target	pg_ESM1b	19.0	15.0	22.0
+R2	target	pg_PoET	12.0	11.0	17.0
+R3	O	am	11.0	10.0	12.0
+R3	O	pg_ClinPred	2.0	2.0	3.0
+R3	O	pg_DANN	27.0	26.0	30.0
+R3	O	pg_MutationTaster	26.0	26.0	27.0
+R3	O	pg_CADD	20.0	16.0	22.0
+R3	O	pg_FATHMM	29.0	26.0	30.0
+R3	O	pg_LRT	28.0	27.0	30.0
+R3	O	pg_LIST-S2	25.0	25.0	25.0
+R3	O	pg_PrimateAI	30.0	27.0	30.0
+R3	O	pg_MutPred	10.0	10.0	12.0
+R3	O	pg_MutationAssessor	17.0	14.0	21.0
+R3	O	pg_SIFT4G	21.0	18.0	22.0
+R3	O	pg_SIFT	24.0	22.0	24.0
+R3	O	pg_PolyPhen2 (HDIV)	22.0	21.0	23.0
+R3	O	pg_MPC	31.0	31.0	31.0
+R3	O	pg_Provean	16.0	13.0	18.0
+R3	O	pg_DEOGEN2	14.0	11.0	18.024999999999977
+R3	O	pg_PolyPhen2 (HVAR)	18.0	15.0	20.0
+R3	O	pg_gMVP	8.0	4.0	9.0
+R3	O	pg_VARITY (R)	6.0	4.0	8.0
+R3	O	pg_VARITY (ER)	9.0	6.0	9.0
+R3	O	pg_BayesDel (addAF)	3.0	2.0	3.0
+R3	O	pg_BayesDel (noAF)	5.0	4.0	8.0
+R3	O	pg_REVEL	4.0	4.0	7.0
+R3	O	pg_VEST4	7.0	4.0	9.0
+R3	O	pg_MetaRNN	1.0	1.0	1.0
+R3	O	pg_TranceptEVE_L	23.0	17.0	24.0
+R3	O	pg_GEMME	13.0	11.0	18.0
+R3	O	pg_EVE	15.0	12.0	20.0
+R3	O	pg_ESM1b	19.0	15.0	22.0
+R3	O	pg_PoET	12.0	11.0	17.0
+R3	target	am	11.0	10.0	12.0
+R3	target	pg_ClinPred	2.0	2.0	3.0
+R3	target	pg_DANN	27.0	26.0	30.0
+R3	target	pg_MutationTaster	26.0	26.0	27.0
+R3	target	pg_CADD	20.0	16.0	22.0
+R3	target	pg_FATHMM	30.0	26.975	30.0
+R3	target	pg_LRT	28.0	27.0	30.0
+R3	target	pg_LIST-S2	25.0	25.0	25.0
+R3	target	pg_PrimateAI	29.0	27.0	30.0
+R3	target	pg_MutPred	10.0	10.0	13.0
+R3	target	pg_MutationAssessor	17.0	14.0	21.0
+R3	target	pg_SIFT4G	21.0	18.0	22.0
+R3	target	pg_SIFT	24.0	22.0	24.0
+R3	target	pg_PolyPhen2 (HDIV)	22.0	21.0	23.0
+R3	target	pg_MPC	31.0	31.0	31.0
+R3	target	pg_Provean	15.0	13.0	18.0
+R3	target	pg_DEOGEN2	14.0	11.0	18.0
+R3	target	pg_PolyPhen2 (HVAR)	18.0	15.0	20.0
+R3	target	pg_gMVP	8.0	4.0	9.0
+R3	target	pg_VARITY (R)	6.0	4.0	8.0
+R3	target	pg_VARITY (ER)	9.0	6.0	9.0
+R3	target	pg_BayesDel (addAF)	3.0	2.0	3.0
+R3	target	pg_BayesDel (noAF)	5.0	4.0	8.0
+R3	target	pg_REVEL	4.0	4.0	7.0
+R3	target	pg_VEST4	7.0	4.0	9.0
+R3	target	pg_MetaRNN	1.0	1.0	1.0
+R3	target	pg_TranceptEVE_L	23.0	17.0	24.0
+R3	target	pg_GEMME	13.0	11.0	18.0
+R3	target	pg_EVE	16.0	12.0	20.0
+R3	target	pg_ESM1b	19.0	15.0	22.0
+R3	target	pg_PoET	12.0	11.0	17.0

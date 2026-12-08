@@ -1,0 +1,49 @@
+figure	panel	series	x	y	lo	hi	n
+later_labels	a	GO SB-exp	0.462612869072037	0.20178524889236382			15348
+later_labels	a	GO D3	0.7423877340506839	0.4771957258274694			15348
+later_labels	a	GO D10	0.9585015318456143	0.8188037529319782			15348
+later_labels	a	GO SB	0.12988174851976642	0.03694292415949961			15348
+later_labels	a	GO SIB	0.9552595311241355	0.684714620797498			15348
+later_labels	a	VEP R1 time split	0.9999730956645733	0.9997671169073126	0.999249582487408	1.0	4294
+later_labels	b	BayesDel addAF vs noAF | R1-eligible benign controls	0.0154867809354668	3.29	0.0133713546861896	0.0175673207242936	
+later_labels	b	BayesDel addAF vs noAF | all benign controls	0.0226481722410643	3.0300000000000002	0.0201881341724124	0.0250106603668696	
+later_labels	b	BayesDel addAF vs noAF | controls weighted to VUS frequencies	0.0033748560000288	2.77	0.0014649256184136	0.0053975069257681	
+later_labels	b	BayesDel addAF vs noAF | VUS later classified benign (time split)		2.51			4
+later_labels	b	AlphaMissense vs ESM1b | R1-eligible benign controls	0.0331807438283815	1.8399999999999999	0.0289815960333569	0.0376958429575618	
+later_labels	b	AlphaMissense vs ESM1b | all benign controls	0.0335390015368164	1.5799999999999998	0.0289528036637798	0.0388176654931294	
+later_labels	b	AlphaMissense vs ESM1b | controls weighted to VUS frequencies	0.0242870860076059	1.3199999999999998	0.0172345557296965	0.0321326274502196	
+later_labels	b	AlphaMissense vs ESM1b | VUS later classified benign (time split)		1.0599999999999998			15
+later_labels	b	AlphaMissense vs REVEL | R1-eligible benign controls	-0.0081326249619082	0.39	-0.0106079422628348	-0.0056481778257568	
+later_labels	b	AlphaMissense vs REVEL | all benign controls	-0.0087607227517222	0.13	-0.0117378380238894	-0.0057176002240817	
+later_labels	b	AlphaMissense vs REVEL | controls weighted to VUS frequencies	-0.0100570417748665	-0.13	-0.0133551397835853	-0.0070161779504363	
+later_labels	b	AlphaMissense vs REVEL | VUS later classified benign (time split)	-0.0158607932290737	-0.39	-0.0237452127848331	-0.0078624621672751	4153
+rule_profiles	literature	GO SB	['1-9', '10-49', '50-199', '>=200']	[39.011, 14.207, 2.043, 0.463]			[25457905, 101177432, 98907537, 45206999]
+rule_profiles	literature	GO SIB	['1-9', '10-49', '50-199', '>=200']	[98.537, 96.691, 94.549, 91.633]			[25457905, 101177432, 98907537, 45206999]
+rule_profiles	literature	PTM phosphorylation_y	['1-9', '10-49', '50-199', '>=200']	[94.97, 76.314, 52.239, 40.873]			
+rule_profiles	literature	PTM ubiquitination_k	['1-9', '10-49', '50-199', '>=200']	[99.844, 90.429, 62.433, 53.245]			
+rule_profiles	literature	PTM sumoylation_k	['1-9', '10-49', '50-199', '>=200']	[95.148, 94.076, 90.857, 82.519]			
+rule_profiles	literature	PTM acetylation_k	['1-9', '10-49', '50-199', '>=200']	[100.0, 99.687, 92.276, 73.856]			
+rule_profiles	literature	PTM methylation_k	['1-9', '10-49', '50-199', '>=200']	[100.0, 99.784, 98.04, 90.267]			
+rule_profiles	literature	PTM methylation_r	['1-9', '10-49', '50-199', '>=200']	[100.0, 99.784, 98.201, 91.081]			
+rule_profiles	literature	PTM glycosylation_n	['1-9', '10-49', '50-199', '>=200']	[100.0, 98.443, 97.665, 95.324]			
+rule_profiles	literature	PTM phosphorylation_st	['1-9', '10-49', '50-199', '>=200']	[93.067, 71.688, 45.955, 37.363]			[31460, 407717, 495868, 245274]
+rule_profiles	literature	PPI degree_product	['1-9', '10-49', '50-199', '>=200']	[58.912, 79.043, 92.643, 98.695]			[6413, 1916359, 9294904, 3032446]
+rule_profiles	literature	PPI released_negative_presence	['1-9', '10-49', '50-199', '>=200']	[26.043, 58.867, 85.905, 89.994]			[887, 6710, 6889, 3158]
+rule_profiles	literature	VEP R1	['1-9', '10-49', '50-199', '>=200']	[95.923, 90.668, 89.521, 92.207]			[3777, 31527, 54909, 42048]
+rule_profiles	literature	VEP R2	['1-9', '10-49', '50-199', '>=200']	[94.202, 80.395, 67.386, 65.461]			[3777, 31527, 54909, 42048]
+rule_profiles	literature	VEP R3	['1-9', '10-49', '50-199', '>=200']	[97.776, 72.087, 36.861, 17.889]			[3777, 31527, 54909, 42048]
+rule_profiles	length	GO SB	['<300', '300-699', '>=700']	[21.445, 8.218, 6.81]			[90712982, 130075174, 67322704]
+rule_profiles	length	GO SIB	['<300', '300-699', '>=700']	[96.212, 95.382, 94.615]			[90712982, 130075174, 67322704]
+rule_profiles	length	PTM phosphorylation_y	['<300', '300-699', '>=700']	[89.762, 75.186, 42.886]			
+rule_profiles	length	PTM ubiquitination_k	['<300', '300-699', '>=700']	[91.736, 82.088, 63.584]			
+rule_profiles	length	PTM sumoylation_k	['<300', '300-699', '>=700']	[98.258, 92.81, 87.76]			
+rule_profiles	length	PTM acetylation_k	['<300', '300-699', '>=700']	[96.853, 95.516, 87.928]			
+rule_profiles	length	PTM methylation_k	['<300', '300-699', '>=700']	[99.78, 99.18, 95.292]			
+rule_profiles	length	PTM methylation_r	['<300', '300-699', '>=700']	[99.718, 99.193, 95.811]			
+rule_profiles	length	PTM glycosylation_n	['<300', '300-699', '>=700']	[100.0, 99.93, 95.666]			
+rule_profiles	length	PTM phosphorylation_st	['<300', '300-699', '>=700']	[90.132, 73.871, 39.327]			[86131, 412797, 703751]
+rule_profiles	length	PPI degree_product	['<300', '300-699', '>=700']	[93.893, 90.783, 93.521]			[4368979, 11285364, 4578278]
+rule_profiles	length	PPI released_negative_presence	['<300', '300-699', '>=700']	[71.411, 72.016, 76.341]			[4960, 8262, 4586]
+rule_profiles	length	VEP R1	['<300', '300-699', '>=700']	[90.702, 90.21, 91.08]			[8367, 37293, 84723]
+rule_profiles	length	VEP R2	['<300', '300-699', '>=700']	[78.14, 73.365, 68.607]			[8367, 37293, 84723]
+rule_profiles	length	VEP R3	['<300', '300-699', '>=700']	[68.591, 57.55, 31.473]			[8367, 37293, 84723]

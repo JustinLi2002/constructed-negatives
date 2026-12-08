@@ -1,0 +1,5 @@
+passed True
+max point difference 4.838e-13
+max relative difference of split-mean intervals 4.106e-06
+additional per-split checks (n_proteins, reversal_fraction, intervals of W_R, delta_O, delta_U, delta_R): all equal
+replicates without O (no recorded counterpart): 1 in total, max 1 in one split

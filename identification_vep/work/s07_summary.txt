@@ -1,0 +1,70 @@
+Baseline missense VUS with a unique VariationID (any review level): 974,239; >=1 star (the cohort): 966,387; excluded as duplicated VariationIDs: 0
+Follow-up release: <PARENT>\identification_vep\data\clinvar\clinvar.vcf.gz; records read: 4,621,475; lines kept (cohort VariationID or key): 973,757
+
+Follow-up window: 2023-12-03 to 2026-11-29 (1,092 days). Event: B/LB >=1 star in the follow-up release (S2: B/LB at any review level). Region R1 from baseline af_max.
+
+== primary
+   region baseline VUS   B/LB >=1*     B/LB 0*   P/LP >=1*     P/LP 0*         VUS conflicting       other   unmatched  event %  Clopper-Pearson
+   O                26           1           0           0           0          18           7           0           0    3.846  [0.097, 19.637]
+   U           966,361       4,293          10       1,939          14     921,000      38,579          49         477    0.444  [0.431, 0.458]
+   total       966,387       4,294          10       1,939          14     921,018      38,586          49         477    0.444  [0.431, 0.458]
+   p_O    3.8462 %  gene-cluster 95% [0.0000, 13.3409] (1000 of 1000 replicates defined, 17,668 clusters); Clopper-Pearson [0.0973, 19.6370]
+   p_U    0.4442 %  gene-cluster 95% [0.3836, 0.5054] (1000 of 1000 replicates defined, 17,668 clusters); Clopper-Pearson [0.4311, 0.4577]
+   ratio  8.6578  gene-cluster 95% [0.0000, 30.1805] (1000 of 1000 replicates defined, 17,668 clusters)
+   diff   3.4019 pp  gene-cluster 95% [-0.4891, 12.9097] (1000 of 1000 replicates defined, 17,668 clusters)
+   s_U    99.9767 %  gene-cluster 95% [99.9250, 100.0000] (1000 of 1000 replicates defined, 17,668 clusters); Clopper-Pearson [99.8703, 99.9994]
+
+== S1_position_match
+   region baseline VUS   B/LB >=1*     B/LB 0*   P/LP >=1*     P/LP 0*         VUS conflicting       other   unmatched  event %  Clopper-Pearson
+   O                26           1           0           0           0          18           7           0           0    3.846  [0.097, 19.637]
+   U           966,361       4,295          10       1,941          14     921,024      38,581          49         447    0.444  [0.431, 0.458]
+   total       966,387       4,296          10       1,941          14     921,042      38,588          49         447    0.445  [0.431, 0.458]
+   p_O    3.8462 %  gene-cluster 95% [0.0000, 13.3409] (1000 of 1000 replicates defined, 17,668 clusters); Clopper-Pearson [0.0973, 19.6370]
+   p_U    0.4445 %  gene-cluster 95% [0.3836, 0.5056] (1000 of 1000 replicates defined, 17,668 clusters); Clopper-Pearson [0.4313, 0.4579]
+   ratio  8.6537  gene-cluster 95% [0.0000, 30.1649] (1000 of 1000 replicates defined, 17,668 clusters)
+   diff   3.4017 pp  gene-cluster 95% [-0.4893, 12.9093] (1000 of 1000 replicates defined, 17,668 clusters)
+   s_U    99.9767 %  gene-cluster 95% [99.9250, 100.0000] (1000 of 1000 replicates defined, 17,668 clusters); Clopper-Pearson [99.8704, 99.9994]
+
+== S2_any_review_level
+   region baseline VUS   B/LB >=1*     B/LB 0*   P/LP >=1*     P/LP 0*         VUS conflicting       other   unmatched  event %  Clopper-Pearson
+   O                46           3           0           0           0          34           9           0           0    6.522  [1.366, 17.896]
+   U           974,193       4,380          10       2,109          21     928,382      38,714          51         526    0.451  [0.437, 0.464]
+   total       974,239       4,383          10       2,109          21     928,416      38,723          51         526    0.451  [0.438, 0.464]
+   p_O    6.5217 %  gene-cluster 95% [0.0000, 13.9535] (1000 of 1000 replicates defined, 17,689 clusters); Clopper-Pearson [1.3657, 17.8964]
+   p_U    0.4506 %  gene-cluster 95% [0.3925, 0.5068] (1000 of 1000 replicates defined, 17,689 clusters); Clopper-Pearson [0.4374, 0.4641]
+   ratio  14.4725  gene-cluster 95% [0.0000, 31.1606] (1000 of 1000 replicates defined, 17,689 clusters)
+   diff   6.0711 pp  gene-cluster 95% [-0.4458, 13.4855] (1000 of 1000 replicates defined, 17,689 clusters)
+   s_U    99.9317 %  gene-cluster 95% [99.8441, 100.0000] (1000 of 1000 replicates defined, 17,689 clusters); Clopper-Pearson [99.8006, 99.9859]
+
+By baseline stratum (primary):
+   k   R1 baseline VUS   B/LB >=1*     B/LB 0*   P/LP >=1*     P/LP 0*         VUS conflicting       other   unmatched  event %  share of events
+   k0  U       879,615       3,617          10       1,783          12     846,988      26,795          38         372    0.411           84.23%
+   k1  U        60,370         494           0         128           2      52,660       6,991           8          87    0.818           11.50%
+   k2  U        25,741         173           0          27           0      20,969       4,553           3          16    0.672            4.03%
+   k3  U           635           9           0           1           0         383         240           0           2    1.417            0.21%
+   k4  O            17           1           0           0           0          10           6           0           0    5.882            0.02%
+   k5  O             9           0           0           0           0           8           1           0           0    0.000            0.00%
+
+Conflicting at follow-up (primary), by CLNSIGCONF terms:
+   O: benign_only 0, pathogenic_only 0, both 0, neither 7
+   U: benign_only 0, pathogenic_only 6,145, both 0, neither 32,434
+Other at follow-up (primary), first CLNSIG term:
+   Uncertain_significance/Uncertain_risk_allele: 21 (O 0)
+   Uncertain_significance/VUS-high: 15 (O 0)
+   Uncertain_significance/VUS-mid: 6 (O 0)
+   Uncertain_significance/VUS-low: 4 (O 0)
+   VUS-high: 2 (O 0)
+   Likely_pathogenic/Likely_pathogenic,_low_penetrance: 1 (O 0)
+Baseline missense VUS with 0 stars (outside the cohort): O 20, U 7,832
+
+Diagnostics (cohort):
+   matched by VariationID: 965,910 of 966,387; unmatched: 477 (VariationID absent 477, on more than one follow-up line 0)
+   S1: unmatched records with exactly one follow-up record at the same position: 30 (B/LB >=1* 2, B/LB 0* 0, P/LP >=1* 2, P/LP 0* 0, VUS 24, conflicting 2, other 0)
+   matched records no longer a missense SNV at follow-up: 517; position or alleles changed: 0
+   matched records whose af_max differs between releases: 287,639; would change R1 region under follow-up af_max: 45 (O->U 0, U->O 45); not used in any result
+   CLNREVSTAT values outside the star map (all follow-up records; counted as 0 stars):
+     (absent): 243,107
+     no_assertion_criteria_provided: 99,813
+     no_classification_provided: 6,630
+     no_classification_for_the_single_variant: 660
+     no_classifications_from_unflagged_records: 140

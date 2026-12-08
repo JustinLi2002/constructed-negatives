@@ -2,8 +2,6 @@
 
 Analysis code for Paper, using reconstructed data and predictions from
 [`ptm-audit`](https://github.com/JustinLi2002/ptm-audit). License: **MIT**.
-The development repository remains private during revision. This checkout
-does not constitute a public release or a new Paper 2 Zenodo snapshot.
 
 ## What is measured
 
@@ -150,6 +148,73 @@ amendments, the target and samples, the cluster scripts, gate records, per-pair
 scores and the analyses behind Extended Data Table 5. `real_model_ppi/README.md`
 describes the layout and how to rerun each step. In that folder, personal paths,
 host names and account names were replaced by placeholders.
+
+## Variant, Gene Ontology and profile analyses (added in v1.7.0)
+
+These folders keep the layout in which they were run. Their scripts locate
+inputs relative to a parent directory that holds this repository as
+`identification/` with each folder beside it. To rerun them, clone the
+repository as `identification/` and copy the folders into its parent
+directory. The scripts in `identification_vep/scripts/`,
+`identification_go/scripts/` and `identification_retarget/ap_posthoc/scripts/`
+take the directories they read as arguments. These analyses also need
+`pyarrow` for Parquet files.
+
+- `identification_vep/`: ClinVar missense variants and released variant-effect
+  predictors. `s01_clinvar_missense.py` to `s05_vus_target.py` build the
+  target, the regional comparisons and the VUS-matched weighting;
+  `s06_baseline_cohort.py`, `s07_link_followup.py`,
+  `s07_conflict_terms_correction.py` and `s08_newly_benign.py` follow variants
+  of uncertain significance from the ClinVar release of 3 December 2023 to
+  that of 29 November 2026.
+- `identification_go/`: the Gene Ontology time split between GOA human
+  releases 220 and 248 (`g01_parse.py`, `g02_counts.py` and the post hoc
+  `g03_posthoc_filter_t1.py`).
+- `paper2_biology_followup/`: the exploratory follow-up planned in
+  `DESIGN.md`. `vep_ranks.py` adds gene-bootstrap intervals to the ranking of
+  31 variant predictors on their common support.
+  `final_profiles/complete_profiles.py` gives coverage profiles by protein
+  length, linked literature (`count_literature.py`) and Pharos target
+  development level; `final_profiles/analysis_notes.md` records the decisions
+  made before these were computed. `coverage.py`, `followup_cases.py` and
+  `go_models.py` are the earlier exploratory scripts described in `DESIGN.md`.
+- `paper2_retarget_figures/make_new_figures.py`: two figures, later labels by
+  baseline region and coverage profiles by sampling rule, drawn from the
+  result files in the folders above; `plotted_values.tsv` lists every plotted
+  value.
+- `identification_retarget/ap_posthoc/`: the post hoc average-precision check
+  of the measured model comparisons, with its plan, scripts and results.
+- `identification_retarget/scripts/build_supp_table6.py`: whether the eligible
+  region identifies the modification-site ordering after the reconstruction's
+  negatives are restricted by annotation depth, from
+  `results_scope_review_perrun.tsv`.
+
+Each `prereg/` folder holds dated plans. Its `.sha256` files record, with UTC
+times and notes, the SHA-256 of the plans and of scripts at fixed points of
+the analysis. `identification_retarget/ap_posthoc/POSTHOC_AP_PLAN.sha256` does
+the same for the average-precision check, with paths relative to the parent
+directory; it also lists the inputs it read and the manuscript files of that
+time. The plans, scripts and results in these folders match the last hash
+recorded for them. Many outputs and one script were written with Windows line
+endings and are stored byte for byte, so check hashes on a checkout without
+line-ending conversion (`git clone -c core.autocrlf=false`).
+
+`DOWNLOADS.tsv` lists each external file with its source, size and checksum;
+the `download_*.sh` scripts fetch the files and `verify_downloads.py` checks
+them. `final_profiles/literature_source.json` gives the source, size and
+checksum of the NCBI gene2pubmed snapshot of 1 December 2026. Raw downloads are not included, nor
+are the per-variant, per-pair and per-protein intermediate tables that the
+scripts regenerate from them; some of these contain third-party predictor
+scores. `complete_profiles.py` also reads the Pharos400 target table
+(`pharos400_tdls_canonicals.csv`), the STRING physical network and the PTM
+reconstruction (see External data) and the sequence files fetched for
+`real_model_ppi/`. `work/` keeps the summaries and result tables. In
+`identification_vep/work/s06_summary.txt` and `s07_summary.txt`, `<PARENT>`
+replaces the local path of the parent directory; nothing else was changed.
+`identification_go/scripts/g02_counts.py` prints its endpoint label in Chinese
+(the share of protein–term pairs unannotated at baseline that gained an
+experimental positive annotation during follow-up); the script is hashed in
+`prereg/` and is unchanged.
 
 ## Current versus historical results
 

@@ -1,0 +1,23 @@
+ontology data/go_obo_20231115/go-basic.obo
+  header: {'format-version': '1.2', 'data-version': 'releases/2023-11-15', 'ontology': 'go'}
+  terms: 47,658 stanzas; non-obsolete by namespace {'BP': 27473, 'MF': 11235, 'CC': 4061}; obsolete 4,889
+  edges: 74,998 ({'is_a': 68218, 'part_of': 6780}); cross-namespace 0; parent missing from file 0; other relationship lines (ignored) 8,456
+
+GAF t0: data/goa_220/goa_human.gaf.220.gz
+  !gaf-version: 2.2
+  !date-generated: 2023-12-04 08:31
+  !generated-by: UniProt
+  !go-version: http://purl.obolibrary.org/obo/go/releases/2023-11-06/extensions/go-plus.owl
+  data lines 635,888; malformed lines skipped 0
+  db: {'UniProtKB': 635888}
+  first taxon: {'taxon:9606': 635888}
+  object type: {'protein': 635888}
+  kept (UniProtKB, taxon 9606): 635,888; dropped 0
+  NOT lines 1,301
+  relations: {'enables': 293809, 'involved_in': 156951, 'located_in': 147707, 'is_active_in': 18016, 'part_of': 13909, 'acts_upstream_of_or_within': 2506, 'colocalizes_with': 1220, 'contributes_to': 1155, 'acts_upstream_of': 450, 'acts_upstream_of_positive_effect': 92, 'acts_upstream_of_or_within_positive_effect': 37, 'acts_upstream_of_negative_effect': 25, 'acts_upstream_of_or_within_negative_effect': 11}
+  evidence: {'IPI': 220353, 'TAS': 97863, 'IDA': 96853, 'IEA': 71658, 'IBA': 61919, 'ISS': 29747, 'IMP': 25845, 'NAS': 12714, 'HDA': 9421, 'IGI': 1981, 'ND': 1696, 'IC': 1481, 'ISA': 1439, 'EXP': 981, 'IEP': 940, 'RCA': 471, 'ISO': 328, 'HMP': 128, 'HEP': 43, 'IKR': 24, 'ISM': 3}
+  GO id mapping (lines): {'direct': 635881, 'obsolete_unmapped': 5, 'replaced_by': 2}
+  GO id mapping (distinct ids): {'direct': 18676, 'replaced_by': 1, 'obsolete_unmapped': 3}
+  aspect column disagrees with ontology namespace after mapping: 0 lines
+  distinct proteins 19,635; with an isoform in gp_form 0 lines
+  dates: min 20000322, max 20231130, missing 0

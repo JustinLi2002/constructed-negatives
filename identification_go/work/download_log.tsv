@@ -1,0 +1,4 @@
+item	file	url	http_code	bytes	finished_utc
+G1	goa_248_current/goa_human.gaf.gz	https://ftp.ebi.ac.uk/pub/databases/GO/goa/HUMAN/goa_human.gaf.gz	200	11091448	2026-12-01T18:09:56Z
+G2	goa_220/goa_human.gaf.220.gz	https://ftp.ebi.ac.uk/pub/databases/GO/goa/old/HUMAN/goa_human.gaf.220.gz	200	8762569	2026-12-01T18:10:07Z
+G4	go_obo_20231115/go-basic.obo	https://release.geneontology.org/2023-11-15/ontology/go-basic.obo	200	31136976	2026-12-01T18:10:08Z

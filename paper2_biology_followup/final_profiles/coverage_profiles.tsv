@@ -1,0 +1,514 @@
+task	rule	scope	unit	feature	group_a	group_b	O	U	total	excluded_fraction
+GO	D10	BP	protein-term pair	length	300-699		4549520	89062487	93612007	0.9514002514656053
+GO	D10	BP	protein-term pair	length	<300		2690328	62594845	65285173	0.9587911331719992
+GO	D10	BP	protein-term pair	length	>=700		3678999	44772043	48451042	0.9240677011652298
+GO	D10	BP	protein-term pair	length	unmapped		0	3298277	3298277	1.0
+GO	D10	BP	protein-term pair	literature	0		0	635112	635112	1.0
+GO	D10	BP	protein-term pair	literature	1-9		0	18323555	18323555	1.0
+GO	D10	BP	protein-term pair	literature	10-49		346781	72476795	72823576	0.9952380668590073
+GO	D10	BP	protein-term pair	literature	50-199		2658119	68527069	71185188	0.9626590998116069
+GO	D10	BP	protein-term pair	literature	>=200		7903735	24616271	32520006	0.7569577631689244
+GO	D10	BP	protein-term pair	literature	unmapped		10212	15148850	15159062	0.9993263435428921
+GO	D10	BP	protein-term pair	tdl	Tbio		5113225	113249133	118362358	0.9568002438748305
+GO	D10	BP	protein-term pair	tdl	Tchem		4296312	28708376	33004688	0.8698272196967898
+GO	D10	BP	protein-term pair	tdl	Tclin		1509310	5943221	7452531	0.7974768571912012
+GO	D10	BP	protein-term pair	tdl	Tdark		0	50065115	50065115	1.0
+GO	D10	BP	protein-term pair	tdl	unmapped		0	1761807	1761807	1.0
+GO	D10	CC	protein-term pair	length	300-699		156150	12255574	12411724	0.9874191530523883
+GO	D10	CC	protein-term pair	length	<300		110349	8542330	8652679	0.9872468399671361
+GO	D10	CC	protein-term pair	length	>=700		168121	6253128	6421249	0.9738180220078679
+GO	D10	CC	protein-term pair	length	unmapped		0	437133	437133	1.0
+GO	D10	CC	protein-term pair	literature	0		0	84192	84192	1.0
+GO	D10	CC	protein-term pair	literature	1-9		0	2428566	2428566	1.0
+GO	D10	CC	protein-term pair	literature	10-49		4050	9647443	9651493	0.9995803758029975
+GO	D10	CC	protein-term pair	literature	50-199		99655	9333656	9433311	0.9894358407138278
+GO	D10	CC	protein-term pair	literature	>=200		330915	3985227	4316142	0.9233308357324667
+GO	D10	CC	protein-term pair	literature	unmapped		0	2009081	2009081	1.0
+GO	D10	CC	protein-term pair	tdl	Tbio		188408	15500090	15688498	0.9879906922893447
+GO	D10	CC	protein-term pair	tdl	Tchem		195101	4181472	4376573	0.9554215135906564
+GO	D10	CC	protein-term pair	tdl	Tclin		51111	938194	989305	0.9483364584228322
+GO	D10	CC	protein-term pair	tdl	Tdark		0	6634857	6634857	1.0
+GO	D10	CC	protein-term pair	tdl	unmapped		0	233552	233552	1.0
+GO	D10	MF	protein-term pair	length	300-699		392671	23658772	24051443	0.9836737030705393
+GO	D10	MF	protein-term pair	length	<300		99394	16675736	16775130	0.9940749192405662
+GO	D10	MF	protein-term pair	length	>=700		300793	12149620	12450413	0.9758407211070026
+GO	D10	MF	protein-term pair	length	unmapped		0	847064	847064	1.0
+GO	D10	MF	protein-term pair	literature	0		0	163113	163113	1.0
+GO	D10	MF	protein-term pair	literature	1-9		0	4705784	4705784	1.0
+GO	D10	MF	protein-term pair	literature	10-49		10482	18691881	18702363	0.9994395360629028
+GO	D10	MF	protein-term pair	literature	50-199		102071	18186967	18289038	0.9944190066202498
+GO	D10	MF	protein-term pair	literature	>=200		680305	7690546	8370851	0.9187292904867139
+GO	D10	MF	protein-term pair	literature	unmapped		0	3892901	3892901	1.0
+GO	D10	MF	protein-term pair	tdl	Tbio		293418	30121072	30414490	0.9903526904445874
+GO	D10	MF	protein-term pair	tdl	Tchem		342566	8140237	8482803	0.9596164145271321
+GO	D10	MF	protein-term pair	tdl	Tclin		156874	1760002	1916876	0.9181616338250361
+GO	D10	MF	protein-term pair	tdl	Tdark		0	12857396	12857396	1.0
+GO	D10	MF	protein-term pair	tdl	unmapped		0	452485	452485	1.0
+GO	D10	all	protein-term pair	length	300-699		5098341	124976833	130075174	0.9608046574667661
+GO	D10	all	protein-term pair	length	<300		2900071	87812911	90712982	0.9680302539277124
+GO	D10	all	protein-term pair	length	>=700		4147913	63174791	67322704	0.9383876054651638
+GO	D10	all	protein-term pair	length	unmapped		0	4582474	4582474	1.0
+GO	D10	all	protein-term pair	literature	0		0	882417	882417	1.0
+GO	D10	all	protein-term pair	literature	1-9		0	25457905	25457905	1.0
+GO	D10	all	protein-term pair	literature	10-49		361313	100816119	101177432	0.9964289170731275
+GO	D10	all	protein-term pair	literature	50-199		2859845	96047692	98907537	0.9710856716612001
+GO	D10	all	protein-term pair	literature	>=200		8914955	36292044	45206999	0.8027970182227756
+GO	D10	all	protein-term pair	literature	unmapped		10212	21050832	21061044	0.9995151237517
+GO	D10	all	protein-term pair	tdl	Tbio		5595051	158870295	164465346	0.9659803652497104
+GO	D10	all	protein-term pair	tdl	Tchem		4833979	41030085	45864064	0.8946020352666524
+GO	D10	all	protein-term pair	tdl	Tclin		1717295	8641417	10358712	0.8342173235436993
+GO	D10	all	protein-term pair	tdl	Tdark		0	69557368	69557368	1.0
+GO	D10	all	protein-term pair	tdl	unmapped		0	2447844	2447844	1.0
+GO	D3	BP	protein-term pair	length	300-699		24345747	69266260	93612007	0.7399292272411166
+GO	D3	BP	protein-term pair	length	<300		12958256	52326917	65285173	0.801513032675888
+GO	D3	BP	protein-term pair	length	>=700		16459341	31991701	48451042	0.660289225565056
+GO	D3	BP	protein-term pair	length	unmapped		10235	3288042	3298277	0.996896864635687
+GO	D3	BP	protein-term pair	literature	0		10228	624884	635112	0.9838957538197987
+GO	D3	BP	protein-term pair	literature	1-9		204601	18118954	18323555	0.9888339899108006
+GO	D3	BP	protein-term pair	literature	10-49		7995675	64827901	72823576	0.8902048561855848
+GO	D3	BP	protein-term pair	literature	50-199		24067112	47118076	71185188	0.661908429601956
+GO	D3	BP	protein-term pair	literature	>=200		21311840	11208166	32520006	0.34465448745612165
+GO	D3	BP	protein-term pair	literature	unmapped		184123	14974939	15159062	0.9878539318593723
+GO	D3	BP	protein-term pair	tdl	Tbio		33663163	84699195	118362358	0.7155923253911518
+GO	D3	BP	protein-term pair	tdl	Tchem		16163525	16841163	33004688	0.5102657840607371
+GO	D3	BP	protein-term pair	tdl	Tclin		3731965	3720566	7452531	0.499235226260716
+GO	D3	BP	protein-term pair	tdl	Tdark		214926	49850189	50065115	0.995707070681851
+GO	D3	BP	protein-term pair	tdl	unmapped		0	1761807	1761807	1.0
+GO	D3	CC	protein-term pair	length	300-699		3589146	8822578	12411724	0.7108261511454815
+GO	D3	CC	protein-term pair	length	<300		2058310	6594369	8652679	0.7621187611374466
+GO	D3	CC	protein-term pair	length	>=700		2515405	3905844	6421249	0.6082685782781512
+GO	D3	CC	protein-term pair	length	unmapped		0	437133	437133	1.0
+GO	D3	CC	protein-term pair	literature	0		0	84192	84192	1.0
+GO	D3	CC	protein-term pair	literature	1-9		17627	2410939	2428566	0.9927418073052163
+GO	D3	CC	protein-term pair	literature	10-49		1303727	8347766	9651493	0.8649196554356927
+GO	D3	CC	protein-term pair	literature	50-199		3951917	5481394	9433311	0.5810678774398512
+GO	D3	CC	protein-term pair	literature	>=200		2855750	1460392	4316142	0.3383558742969995
+GO	D3	CC	protein-term pair	literature	unmapped		33840	1975241	2009081	0.9831564780115883
+GO	D3	CC	protein-term pair	tdl	Tbio		5205571	10482927	15688498	0.6681918817212458
+GO	D3	CC	protein-term pair	tdl	Tchem		2348712	2027861	4376573	0.4633444935112473
+GO	D3	CC	protein-term pair	tdl	Tclin		464983	524322	989305	0.5299902456775211
+GO	D3	CC	protein-term pair	tdl	Tdark		143595	6491262	6634857	0.9783574838161546
+GO	D3	CC	protein-term pair	tdl	unmapped		0	233552	233552	1.0
+GO	D3	MF	protein-term pair	length	300-699		6538162	17513281	24051443	0.7281592626271945
+GO	D3	MF	protein-term pair	length	<300		3072099	13703031	16775130	0.8168658603539883
+GO	D3	MF	protein-term pair	length	>=700		3854692	8595721	12450413	0.6903964551216092
+GO	D3	MF	protein-term pair	length	unmapped		0	847064	847064	1.0
+GO	D3	MF	protein-term pair	literature	0		0	163113	163113	1.0
+GO	D3	MF	protein-term pair	literature	1-9		18393	4687391	4705784	0.9960914058103815
+GO	D3	MF	protein-term pair	literature	10-49		1817025	16885338	18702363	0.9028451645388339
+GO	D3	MF	protein-term pair	literature	50-199		6012384	12276654	18289038	0.671257504085234
+GO	D3	MF	protein-term pair	literature	>=200		5590888	2779963	8370851	0.33210040412856473
+GO	D3	MF	protein-term pair	literature	unmapped		26263	3866638	3892901	0.9932536172895227
+GO	D3	MF	protein-term pair	tdl	Tbio		7995673	22418817	30414490	0.7371097460453883
+GO	D3	MF	protein-term pair	tdl	Tchem		4439357	4043446	8482803	0.4766639046079462
+GO	D3	MF	protein-term pair	tdl	Tclin		993128	923748	1916876	0.48190284608915757
+GO	D3	MF	protein-term pair	tdl	Tdark		36795	12820601	12857396	0.9971382230118758
+GO	D3	MF	protein-term pair	tdl	unmapped		0	452485	452485	1.0
+GO	D3	all	protein-term pair	length	300-699		34473055	95602119	130075174	0.7349759070858518
+GO	D3	all	protein-term pair	length	<300		18088665	72624317	90712982	0.800594527914428
+GO	D3	all	protein-term pair	length	>=700		22829438	44493266	67322704	0.6608954090732897
+GO	D3	all	protein-term pair	length	unmapped		10235	4572239	4582474	0.9977664903281502
+GO	D3	all	protein-term pair	literature	0		10228	872189	882417	0.9884091081654138
+GO	D3	all	protein-term pair	literature	1-9		240621	25217284	25457905	0.9905482796011691
+GO	D3	all	protein-term pair	literature	10-49		11116427	90061005	101177432	0.8901293818170835
+GO	D3	all	protein-term pair	literature	50-199		34031413	64876124	98907537	0.6559269997796022
+GO	D3	all	protein-term pair	literature	>=200		29758478	15448521	45206999	0.3417285230545828
+GO	D3	all	protein-term pair	literature	unmapped		244226	20816818	21061044	0.988403898686124
+GO	D3	all	protein-term pair	tdl	Tbio		46864407	117600939	164465346	0.7150499595215639
+GO	D3	all	protein-term pair	tdl	Tchem		22951594	22912470	45864064	0.499573478704373
+GO	D3	all	protein-term pair	tdl	Tclin		5190076	5168636	10358712	0.49896512230478074
+GO	D3	all	protein-term pair	tdl	Tdark		395316	69162052	69557368	0.9943166912238542
+GO	D3	all	protein-term pair	tdl	unmapped		0	2447844	2447844	1.0
+GO	SB	BP	protein-term pair	length	300-699		85099243	8512764	93612007	0.09093666798533653
+GO	SB	BP	protein-term pair	length	<300		50267469	15017704	65285173	0.23003238422911126
+GO	SB	BP	protein-term pair	length	>=700		44998814	3452228	48451042	0.07125188349922382
+GO	SB	BP	protein-term pair	length	unmapped		901181	2397096	3298277	0.7267721904497408
+GO	SB	BP	protein-term pair	literature	0		102424	532688	635112	0.8387308065349104
+GO	SB	BP	protein-term pair	literature	1-9		10640555	7683000	18323555	0.4192963647065212
+GO	SB	BP	protein-term pair	literature	10-49		61073708	11749868	72823576	0.16134703409785864
+GO	SB	BP	protein-term pair	literature	50-199		69576880	1608308	71185188	0.02259329567268966
+GO	SB	BP	protein-term pair	literature	>=200		32325370	194636	32520006	0.005985115746903614
+GO	SB	BP	protein-term pair	literature	unmapped		7547770	7611292	15159062	0.5020951824064048
+GO	SB	BP	protein-term pair	tdl	Tbio		112093030	6269328	118362358	0.052967244873577124
+GO	SB	BP	protein-term pair	tdl	Tchem		32584684	420004	33004688	0.012725586134915137
+GO	SB	BP	protein-term pair	tdl	Tclin		7442287	10244	7452531	0.0013745665734231766
+GO	SB	BP	protein-term pair	tdl	Tdark		28757595	21307520	50065115	0.42559614613888336
+GO	SB	BP	protein-term pair	tdl	unmapped		389111	1372696	1761807	0.7791409615241625
+GO	SB	CC	protein-term pair	length	300-699		11803340	608384	12411724	0.049016881135932444
+GO	SB	CC	protein-term pair	length	<300		7490231	1162448	8652679	0.13434544376371757
+GO	SB	CC	protein-term pair	length	>=700		6170019	251230	6421249	0.03912478709360126
+GO	SB	CC	protein-term pair	length	unmapped		164175	272958	437133	0.6244278057250311
+GO	SB	CC	protein-term pair	literature	0		35304	48888	84192	0.580672748004561
+GO	SB	CC	protein-term pair	literature	1-9		1879934	548632	2428566	0.2259077990880215
+GO	SB	CC	protein-term pair	literature	10-49		8866569	784924	9651493	0.08132669215011605
+GO	SB	CC	protein-term pair	literature	50-199		9368127	65184	9433311	0.006909981023629985
+GO	SB	CC	protein-term pair	literature	>=200		4314784	1358	4316142	0.00031463283645440766
+GO	SB	CC	protein-term pair	literature	unmapped		1163047	846034	2009081	0.42110497287068066
+GO	SB	CC	protein-term pair	tdl	Tbio		15335418	353080	15688498	0.022505659878976306
+GO	SB	CC	protein-term pair	tdl	Tchem		4352129	24444	4376573	0.005585191884152281
+GO	SB	CC	protein-term pair	tdl	Tclin		989305	0	989305	0.0
+GO	SB	CC	protein-term pair	tdl	Tdark		4868099	1766758	6634857	0.26628426204212086
+GO	SB	CC	protein-term pair	tdl	unmapped		82814	150738	233552	0.6454151537987257
+GO	SB	MF	protein-term pair	length	300-699		22483367	1568076	24051443	0.06519675347545675
+GO	SB	MF	protein-term pair	length	<300		13502166	3272964	16775130	0.1951081154065572
+GO	SB	MF	protein-term pair	length	>=700		11569028	881385	12450413	0.07079162755484497
+GO	SB	MF	protein-term pair	length	unmapped		228779	618285	847064	0.7299153310729768
+GO	SB	MF	protein-term pair	literature	0		28932	134181	163113	0.8226260322598444
+GO	SB	MF	protein-term pair	literature	1-9		3006158	1699626	4705784	0.3611780736217387
+GO	SB	MF	protein-term pair	literature	10-49		16863294	1839069	18702363	0.09833351004897081
+GO	SB	MF	protein-term pair	literature	50-199		17941746	347292	18289038	0.018989079688062325
+GO	SB	MF	protein-term pair	literature	>=200		8357696	13155	8370851	0.0015715248067370929
+GO	SB	MF	protein-term pair	literature	unmapped		1585514	2307387	3892901	0.5927165884773334
+GO	SB	MF	protein-term pair	tdl	Tbio		29127931	1286559	30414490	0.042300857255867186
+GO	SB	MF	protein-term pair	tdl	Tchem		8445969	36834	8482803	0.004342196795092377
+GO	SB	MF	protein-term pair	tdl	Tclin		1908983	7893	1916876	0.004117637238924166
+GO	SB	MF	protein-term pair	tdl	Tdark		8187371	4670025	12857396	0.36321701532720935
+GO	SB	MF	protein-term pair	tdl	unmapped		113086	339399	452485	0.7500779031349105
+GO	SB	all	protein-term pair	length	300-699		119385950	10689224	130075174	0.0821772800396177
+GO	SB	all	protein-term pair	length	<300		71259866	19453116	90712982	0.21444688038146514
+GO	SB	all	protein-term pair	length	>=700		62737861	4584843	67322704	0.06810247847442373
+GO	SB	all	protein-term pair	length	unmapped		1294135	3288339	4582474	0.717590323480286
+GO	SB	all	protein-term pair	literature	0		166660	715757	882417	0.8111323784559907
+GO	SB	all	protein-term pair	literature	1-9		15526647	9931258	25457905	0.390105077381662
+GO	SB	all	protein-term pair	literature	10-49		86803571	14373861	101177432	0.14206588085769958
+GO	SB	all	protein-term pair	literature	50-199		96886753	2020784	98907537	0.02043104156966319
+GO	SB	all	protein-term pair	literature	>=200		44997850	209149	45206999	0.004626473878524872
+GO	SB	all	protein-term pair	literature	unmapped		10296331	10764713	21061044	0.511119629207365
+GO	SB	all	protein-term pair	tdl	Tbio		156556379	7908967	164465346	0.0480889572931674
+GO	SB	all	protein-term pair	tdl	Tchem		45382782	481282	45864064	0.010493662314791817
+GO	SB	all	protein-term pair	tdl	Tclin		10340575	18137	10358712	0.0017508933543089141
+GO	SB	all	protein-term pair	tdl	Tdark		41813065	27744303	69557368	0.3988693620494668
+GO	SB	all	protein-term pair	tdl	unmapped		585011	1862833	2447844	0.7610096885259028
+GO	SB-exp	BP	protein-term pair	length	300-699		47323027	46288980	93612007	0.494476953154097
+GO	SB-exp	BP	protein-term pair	length	<300		26823056	38462117	65285173	0.5891401559125837
+GO	SB-exp	BP	protein-term pair	length	>=700		28376906	20074136	48451042	0.41431794181020914
+GO	SB-exp	BP	protein-term pair	length	unmapped		30719	3267558	3298277	0.9906863492666019
+GO	SB-exp	BP	protein-term pair	literature	0		10228	624884	635112	0.9838957538197987
+GO	SB-exp	BP	protein-term pair	literature	1-9		962229	17361326	18323555	0.9474867731725639
+GO	SB-exp	BP	protein-term pair	literature	10-49		24902991	47920585	72823576	0.6580366913044754
+GO	SB-exp	BP	protein-term pair	literature	50-199		47820517	23364671	71185188	0.3282237731815782
+GO	SB-exp	BP	protein-term pair	literature	>=200		28284536	4235470	32520006	0.13024198089016342
+GO	SB-exp	BP	protein-term pair	literature	unmapped		573207	14585855	15159062	0.9621871722669912
+GO	SB-exp	BP	protein-term pair	tdl	Tbio		69422358	48940000	118362358	0.41347604784960434
+GO	SB-exp	BP	protein-term pair	tdl	Tchem		25462055	7542633	33004688	0.2285321709449276
+GO	SB-exp	BP	protein-term pair	tdl	Tclin		5795594	1656937	7452531	0.2223321177731431
+GO	SB-exp	BP	protein-term pair	tdl	Tdark		1873701	48191414	50065115	0.9625747189435199
+GO	SB-exp	BP	protein-term pair	tdl	unmapped		0	1761807	1761807	1.0
+GO	SB-exp	CC	protein-term pair	length	300-699		7435787	4975937	12411724	0.4009061915975573
+GO	SB-exp	CC	protein-term pair	length	<300		4345940	4306739	8652679	0.4977347478162544
+GO	SB-exp	CC	protein-term pair	length	>=700		4429674	1991575	6421249	0.31015383455773166
+GO	SB-exp	CC	protein-term pair	length	unmapped		8147	428986	437133	0.9813626516414913
+GO	SB-exp	CC	protein-term pair	literature	0		1358	82834	84192	0.9838702014443178
+GO	SB-exp	CC	protein-term pair	literature	1-9		208946	2219620	2428566	0.9139632194471964
+GO	SB-exp	CC	protein-term pair	literature	10-49		4315130	5336363	9651493	0.5529054416762257
+GO	SB-exp	CC	protein-term pair	literature	50-199		7583020	1850291	9433311	0.19614438663158673
+GO	SB-exp	CC	protein-term pair	literature	>=200		3963301	352841	4316142	0.08174916395243716
+GO	SB-exp	CC	protein-term pair	literature	unmapped		147793	1861288	2009081	0.926437510483649
+GO	SB-exp	CC	protein-term pair	tdl	Tbio		10800973	4887525	15688498	0.31153555936329913
+GO	SB-exp	CC	protein-term pair	tdl	Tchem		3700851	675722	4376573	0.1543952311546043
+GO	SB-exp	CC	protein-term pair	tdl	Tclin		818501	170804	989305	0.17265049706612218
+GO	SB-exp	CC	protein-term pair	tdl	Tdark		896507	5738350	6634857	0.8648792279924044
+GO	SB-exp	CC	protein-term pair	tdl	unmapped		2716	230836	233552	0.9883708981297527
+GO	SB-exp	MF	protein-term pair	length	300-699		17843361	6208082	24051443	0.2581168206830667
+GO	SB-exp	MF	protein-term pair	length	<300		11196446	5578684	16775130	0.3325568266833104
+GO	SB-exp	MF	protein-term pair	length	>=700		9463414	2986999	12450413	0.23991163987893413
+GO	SB-exp	MF	protein-term pair	length	unmapped		13154	833910	847064	0.9844710671212564
+GO	SB-exp	MF	protein-term pair	literature	0		2623	160490	163113	0.983919123552384
+GO	SB-exp	MF	protein-term pair	literature	1-9		999516	3706268	4705784	0.7875984108067858
+GO	SB-exp	MF	protein-term pair	literature	10-49		12570413	6131950	18702363	0.3278703338182453
+GO	SB-exp	MF	protein-term pair	literature	50-199		16430780	1858258	18289038	0.10160501607574986
+GO	SB-exp	MF	protein-term pair	literature	>=200		8155369	215482	8370851	0.025741946667071244
+GO	SB-exp	MF	protein-term pair	literature	unmapped		357674	3535227	3892901	0.9081214754754873
+GO	SB-exp	MF	protein-term pair	tdl	Tbio		25124745	5289745	30414490	0.17392187079250712
+GO	SB-exp	MF	protein-term pair	tdl	Tchem		7925822	556981	8482803	0.06566001827461984
+GO	SB-exp	MF	protein-term pair	tdl	Tclin		1709540	207336	1916876	0.10816349101350323
+GO	SB-exp	MF	protein-term pair	tdl	Tdark		3729962	9127434	12857396	0.709897556239226
+GO	SB-exp	MF	protein-term pair	tdl	unmapped		26306	426179	452485	0.9418632661856194
+GO	SB-exp	all	protein-term pair	length	300-699		72602175	57472999	130075174	0.44184449063277825
+GO	SB-exp	all	protein-term pair	length	<300		42365442	48347540	90712982	0.5329726675725421
+GO	SB-exp	all	protein-term pair	length	>=700		42269994	25052710	67322704	0.3721286952467031
+GO	SB-exp	all	protein-term pair	length	unmapped		52020	4530454	4582474	0.9886480534313997
+GO	SB-exp	all	protein-term pair	literature	0		14209	868208	882417	0.983897635698315
+GO	SB-exp	all	protein-term pair	literature	1-9		2170691	23287214	25457905	0.91473410714668
+GO	SB-exp	all	protein-term pair	literature	10-49		41788534	59388898	101177432	0.5869777165326749
+GO	SB-exp	all	protein-term pair	literature	50-199		71834317	27073220	98907537	0.2737225172233336
+GO	SB-exp	all	protein-term pair	literature	>=200		40403206	4803793	45206999	0.1062621520176555
+GO	SB-exp	all	protein-term pair	literature	unmapped		1078674	19982370	21061044	0.9487834506209664
+GO	SB-exp	all	protein-term pair	tdl	Tbio		105348076	59117270	164465346	0.35945122445429933
+GO	SB-exp	all	protein-term pair	tdl	Tchem		37088728	8775336	45864064	0.19133358962694627
+GO	SB-exp	all	protein-term pair	tdl	Tclin		8323635	2035077	10358712	0.19646042867105487
+GO	SB-exp	all	protein-term pair	tdl	Tdark		6500170	63057198	69557368	0.9065495117641599
+GO	SB-exp	all	protein-term pair	tdl	unmapped		29022	2418822	2447844	0.9881438523043136
+GO	SIB	BP	protein-term pair	length	300-699		2942488	90669519	93612007	0.9685671945907537
+GO	SIB	BP	protein-term pair	length	<300		1620962	63664211	65285173	0.97517105453638
+GO	SIB	BP	protein-term pair	length	>=700		1862552	46588490	48451042	0.9615580610216804
+GO	SIB	BP	protein-term pair	length	unmapped		9896	3288381	3298277	0.9969996455725216
+GO	SIB	BP	protein-term pair	literature	0		658	634454	635112	0.9989639622617743
+GO	SIB	BP	protein-term pair	literature	1-9		128279	18195276	18323555	0.9929992296800484
+GO	SIB	BP	protein-term pair	literature	10-49		1403382	71420194	72823576	0.9807290155594666
+GO	SIB	BP	protein-term pair	literature	50-199		2596853	68588335	71185188	0.963519756385275
+GO	SIB	BP	protein-term pair	literature	>=200		2234081	30285925	32520006	0.9313013349382531
+GO	SIB	BP	protein-term pair	literature	unmapped		72645	15086417	15159062	0.9952078169480407
+GO	SIB	BP	protein-term pair	tdl	Tbio		4011228	114351130	118362358	0.966110610942712
+GO	SIB	BP	protein-term pair	tdl	Tchem		1630154	31374534	33004688	0.9506084105385272
+GO	SIB	BP	protein-term pair	tdl	Tclin		449492	7003039	7452531	0.9396859939260903
+GO	SIB	BP	protein-term pair	tdl	Tdark		340362	49724753	50065115	0.9932016135386885
+GO	SIB	BP	protein-term pair	tdl	unmapped		4662	1757145	1761807	0.9973538531746099
+GO	SIB	CC	protein-term pair	length	300-699		1904562	10507162	12411724	0.846551373523936
+GO	SIB	CC	protein-term pair	length	<300		1150986	7501693	8652679	0.8669792326746433
+GO	SIB	CC	protein-term pair	length	>=700		1114577	5306672	6421249	0.8264236443719906
+GO	SIB	CC	protein-term pair	length	unmapped		13246	423887	437133	0.9696980095302803
+GO	SIB	CC	protein-term pair	literature	0		658	83534	84192	0.9921845305967313
+GO	SIB	CC	protein-term pair	literature	1-9		154536	2274030	2428566	0.9363673871741596
+GO	SIB	CC	protein-term pair	literature	10-49		1211891	8439602	9651493	0.8744348672272777
+GO	SIB	CC	protein-term pair	literature	50-199		1784306	7649005	9433311	0.8108505062538487
+GO	SIB	CC	protein-term pair	literature	>=200		948118	3368024	4316142	0.780332065071075
+GO	SIB	CC	protein-term pair	literature	unmapped		83862	1925219	2009081	0.9582585271574416
+GO	SIB	CC	protein-term pair	tdl	Tbio		2666844	13021654	15688498	0.8300127902620124
+GO	SIB	CC	protein-term pair	tdl	Tchem		876337	3500236	4376573	0.7997663925633138
+GO	SIB	CC	protein-term pair	tdl	Tclin		207616	781689	989305	0.7901395424060326
+GO	SIB	CC	protein-term pair	tdl	Tdark		427811	6207046	6634857	0.9355206901972416
+GO	SIB	CC	protein-term pair	tdl	unmapped		4763	228789	233552	0.9796062547098718
+GO	SIB	MF	protein-term pair	length	300-699		1160064	22891379	24051443	0.9517673846014145
+GO	SIB	MF	protein-term pair	length	<300		664372	16110758	16775130	0.9603954186942217
+GO	SIB	MF	protein-term pair	length	>=700		647920	11802493	12450413	0.9479599592399064
+GO	SIB	MF	protein-term pair	length	unmapped		3612	843452	847064	0.9957358593919704
+GO	SIB	MF	protein-term pair	literature	0		578	162535	163113	0.9964564443054815
+GO	SIB	MF	protein-term pair	literature	1-9		89754	4616030	4705784	0.9809268763717162
+GO	SIB	MF	protein-term pair	literature	10-49		732978	17969385	18702363	0.9608082679178027
+GO	SIB	MF	protein-term pair	literature	50-199		1010675	17278363	18289038	0.9447387555321389
+GO	SIB	MF	protein-term pair	literature	>=200		600325	7770526	8370851	0.9282838746024747
+GO	SIB	MF	protein-term pair	literature	unmapped		41658	3851243	3892901	0.9892989829435683
+GO	SIB	MF	protein-term pair	tdl	Tbio		1508927	28905563	30414490	0.9503878907717999
+GO	SIB	MF	protein-term pair	tdl	Tchem		556684	7926119	8482803	0.9343749937373295
+GO	SIB	MF	protein-term pair	tdl	Tclin		137303	1779573	1916876	0.9283714752545287
+GO	SIB	MF	protein-term pair	tdl	Tdark		270372	12587024	12857396	0.9789714806948467
+GO	SIB	MF	protein-term pair	tdl	unmapped		2682	449803	452485	0.9940727316927633
+GO	SIB	all	protein-term pair	length	300-699		6007114	124068060	130075174	0.9538181359649767
+GO	SIB	all	protein-term pair	length	<300		3436320	87276662	90712982	0.9621187626705955
+GO	SIB	all	protein-term pair	length	>=700		3625049	63697655	67322704	0.9461541384315164
+GO	SIB	all	protein-term pair	length	unmapped		26754	4555720	4582474	0.9941616690023773
+GO	SIB	all	protein-term pair	literature	0		1894	880523	882417	0.9978536224936736
+GO	SIB	all	protein-term pair	literature	1-9		372569	25085336	25457905	0.9853652922343767
+GO	SIB	all	protein-term pair	literature	10-49		3348251	97829181	101177432	0.9669071359707964
+GO	SIB	all	protein-term pair	literature	50-199		5391834	93515703	98907537	0.9454861159872984
+GO	SIB	all	protein-term pair	literature	>=200		3782524	41424475	45206999	0.916328796786533
+GO	SIB	all	protein-term pair	literature	unmapped		198165	20862879	21061044	0.9905909222733688
+GO	SIB	all	protein-term pair	tdl	Tbio		8186999	156278347	164465346	0.9502205224436764
+GO	SIB	all	protein-term pair	tdl	Tchem		3063175	42800889	45864064	0.9332118714992199
+GO	SIB	all	protein-term pair	tdl	Tclin		794411	9564301	10358712	0.9233098670954458
+GO	SIB	all	protein-term pair	tdl	Tdark		1038545	68518823	69557368	0.9850692309116699
+GO	SIB	all	protein-term pair	tdl	unmapped		12107	2435737	2447844	0.9950540148800332
+PPI	degree_product	STRING700	unordered nonedge	length	300-699	300-699	1040153	10245211	11285364	0.907831683585926
+PPI	degree_product	STRING700	unordered nonedge	length	300-699	<300	1054945	13009999	14064944	0.9249947244724188
+PPI	degree_product	STRING700	unordered nonedge	length	300-699	>=700	1111947	13273910	14385857	0.9227055433680454
+PPI	degree_product	STRING700	unordered nonedge	length	<300	<300	266817	4102162	4368979	0.9389292097764718
+PPI	degree_product	STRING700	unordered nonedge	length	<300	>=700	563868	8399076	8962944	0.9370889743370036
+PPI	degree_product	STRING700	unordered nonedge	length	>=700	>=700	296643	4281635	4578278	0.9352064247736813
+PPI	degree_product	STRING700	unordered nonedge	literature	0	1-9	75	39	114	0.34210526315789475
+PPI	degree_product	STRING700	unordered nonedge	literature	0	10-49	960	999	1959	0.5099540581929556
+PPI	degree_product	STRING700	unordered nonedge	literature	0	50-199	1291	3024	4315	0.700811123986095
+PPI	degree_product	STRING700	unordered nonedge	literature	0	>=200	329	2140	2469	0.8667476711219118
+PPI	degree_product	STRING700	unordered nonedge	literature	0	unmapped	569	1318	1887	0.6984631690514044
+PPI	degree_product	STRING700	unordered nonedge	literature	1-9	1-9	2635	3778	6413	0.5891158584125994
+PPI	degree_product	STRING700	unordered nonedge	literature	1-9	10-49	66161	156936	223097	0.7034428970358185
+PPI	degree_product	STRING700	unordered nonedge	literature	1-9	50-199	87542	404306	491848	0.8220141181828532
+PPI	degree_product	STRING700	unordered nonedge	literature	1-9	>=200	21785	259569	281354	0.9225708537998394
+PPI	degree_product	STRING700	unordered nonedge	literature	1-9	unmapped	38612	176436	215048	0.8204493880435996
+PPI	degree_product	STRING700	unordered nonedge	literature	10-49	10-49	401615	1514744	1916359	0.7904280982842985
+PPI	degree_product	STRING700	unordered nonedge	literature	10-49	50-199	1052001	7396709	8448710	0.8754838312594467
+PPI	degree_product	STRING700	unordered nonedge	literature	10-49	>=200	257521	4576077	4833598	0.9467227104943357
+PPI	degree_product	STRING700	unordered nonedge	literature	10-49	unmapped	464234	3230043	3694277	0.8743369812279913
+PPI	degree_product	STRING700	unordered nonedge	literature	50-199	50-199	683848	8611056	9294904	0.9264276425017407
+PPI	degree_product	STRING700	unordered nonedge	literature	50-199	>=200	331882	10304996	10636878	0.9687989276552763
+PPI	degree_product	STRING700	unordered nonedge	literature	50-199	unmapped	604037	7530146	8134183	0.9257409133775328
+PPI	degree_product	STRING700	unordered nonedge	literature	>=200	>=200	39586	2992860	3032446	0.9869458516326425
+PPI	degree_product	STRING700	unordered nonedge	literature	>=200	unmapped	146550	4502806	4649356	0.9684795055487254
+PPI	degree_product	STRING700	unordered nonedge	literature	unmapped	unmapped	133140	1644011	1777151	0.9250823368413826
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tbio	Tbio	1520780	15438629	16959409	0.9103282431598884
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tbio	Tchem	762696	11669849	12432545	0.9386532684981232
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tbio	Tclin	159226	3048596	3207822	0.9503632059384841
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tbio	Tdark	278024	1764725	2042749	0.8638971307781818
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tbio	unmapped	894220	10044354	10938574	0.9182507701643743
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tchem	Tchem	94694	2179652	2274346	0.9583642946148035
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tchem	Tclin	39316	1136015	1175331	0.9665489976866092
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tchem	Tdark	70823	677994	748817	0.9054201493822923
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tchem	unmapped	223545	3784611	4008156	0.9442274701882861
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tclin	Tclin	4022	146032	150054	0.9731963159929092
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tclin	Tdark	14994	178283	193277	0.9224222230270545
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tclin	unmapped	46555	986946	1033501	0.9549540832568135
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tdark	Tdark	12210	48727	60937	0.7996291251620526
+PPI	degree_product	STRING700	unordered nonedge	tdl	Tdark	unmapped	82156	576589	658745	0.8752840628771376
+PPI	degree_product	STRING700	unordered nonedge	tdl	unmapped	unmapped	131112	1630991	1762103	0.9255934528231323
+PPI	released_negative_presence	UPNA	protein	length	300-699		2312	5950	8262	0.720164609053498
+PPI	released_negative_presence	UPNA	protein	length	<300		1418	3542	4960	0.7141129032258065
+PPI	released_negative_presence	UPNA	protein	length	>=700		1085	3501	4586	0.7634103794156127
+PPI	released_negative_presence	UPNA	protein	length	unmapped		44	123	167	0.7365269461077845
+PPI	released_negative_presence	UPNA	protein	literature	0		0	1	1	1.0
+PPI	released_negative_presence	UPNA	protein	literature	1-9		656	231	887	0.26042841037204056
+PPI	released_negative_presence	UPNA	protein	literature	10-49		2760	3950	6710	0.5886736214605067
+PPI	released_negative_presence	UPNA	protein	literature	50-199		971	5918	6889	0.8590506604732182
+PPI	released_negative_presence	UPNA	protein	literature	>=200		316	2842	3158	0.8999366687777074
+PPI	released_negative_presence	UPNA	protein	literature	unmapped		156	174	330	0.5272727272727272
+PPI	released_negative_presence	UPNA	protein	tdl	Tbio		2781	8401	11182	0.7512967268824897
+PPI	released_negative_presence	UPNA	protein	tdl	Tchem		415	2755	3170	0.8690851735015773
+PPI	released_negative_presence	UPNA	protein	tdl	Tclin		189	526	715	0.7356643356643356
+PPI	released_negative_presence	UPNA	protein	tdl	Tdark		1431	1312	2743	0.4783084214363835
+PPI	released_negative_presence	UPNA	protein	tdl	unmapped		43	122	165	0.7393939393939394
+PTM	acetylation_k	reconstruction	candidate site	length	300-699		8653	184315	192968	0.9551583682268563
+PTM	acetylation_k	reconstruction	candidate site	length	<300		1430	44013	45443	0.968532007129811
+PTM	acetylation_k	reconstruction	candidate site	length	>=700		38880	283195	322075	0.8792827757509897
+PTM	acetylation_k	reconstruction	candidate site	literature	0		0	136	136	1.0
+PTM	acetylation_k	reconstruction	candidate site	literature	1-9		0	14396	14396	1.0
+PTM	acetylation_k	reconstruction	candidate site	literature	10-49		568	181032	181600	0.9968722466960352
+PTM	acetylation_k	reconstruction	candidate site	literature	50-199		18684	223203	241887	0.9227573205670416
+PTM	acetylation_k	reconstruction	candidate site	literature	>=200		29657	83779	113436	0.7385574244507916
+PTM	acetylation_k	reconstruction	candidate site	literature	unmapped		54	8977	9031	0.9940205957258332
+PTM	acetylation_k	reconstruction	candidate site	tdl	Tbio		20305	332219	352524	0.9424010847488398
+PTM	acetylation_k	reconstruction	candidate site	tdl	Tchem		26203	83131	109334	0.760339875976366
+PTM	acetylation_k	reconstruction	candidate site	tdl	Tclin		1860	20128	21988	0.9154084045843187
+PTM	acetylation_k	reconstruction	candidate site	tdl	Tdark		595	74634	75229	0.992090816041686
+PTM	acetylation_k	reconstruction	candidate site	tdl	unmapped		0	1411	1411	1.0
+PTM	glycosylation_n	reconstruction	candidate site	length	300-699		86	123317	123403	0.9993030963590837
+PTM	glycosylation_n	reconstruction	candidate site	length	<300		0	26701	26701	1.0
+PTM	glycosylation_n	reconstruction	candidate site	length	>=700		9013	198970	207983	0.9566647274056053
+PTM	glycosylation_n	reconstruction	candidate site	literature	0		0	76	76	1.0
+PTM	glycosylation_n	reconstruction	candidate site	literature	1-9		0	7325	7325	1.0
+PTM	glycosylation_n	reconstruction	candidate site	literature	10-49		1714	108370	110084	0.9844300715817013
+PTM	glycosylation_n	reconstruction	candidate site	literature	50-199		3621	151479	155100	0.9766537717601548
+PTM	glycosylation_n	reconstruction	candidate site	literature	>=200		3764	76737	80501	0.9532428168594179
+PTM	glycosylation_n	reconstruction	candidate site	literature	unmapped		0	5001	5001	1.0
+PTM	glycosylation_n	reconstruction	candidate site	tdl	Tbio		7058	220593	227651	0.9689964023878657
+PTM	glycosylation_n	reconstruction	candidate site	tdl	Tchem		895	71962	72857	0.9877156621875729
+PTM	glycosylation_n	reconstruction	candidate site	tdl	Tclin		800	15774	16574	0.9517316278508507
+PTM	glycosylation_n	reconstruction	candidate site	tdl	Tdark		346	39873	40219	0.9913971008727218
+PTM	glycosylation_n	reconstruction	candidate site	tdl	unmapped		0	786	786	1.0
+PTM	methylation_k	reconstruction	candidate site	length	300-699		3355	405602	408957	0.9917962035128387
+PTM	methylation_k	reconstruction	candidate site	length	<300		220	99760	99980	0.9977995599119824
+PTM	methylation_k	reconstruction	candidate site	length	>=700		30213	611588	641801	0.9529246604477088
+PTM	methylation_k	reconstruction	candidate site	literature	0		0	337	337	1.0
+PTM	methylation_k	reconstruction	candidate site	literature	1-9		0	29636	29636	1.0
+PTM	methylation_k	reconstruction	candidate site	literature	10-49		796	367970	368766	0.9978414495913398
+PTM	methylation_k	reconstruction	candidate site	literature	50-199		9674	483961	493635	0.980402524132203
+PTM	methylation_k	reconstruction	candidate site	literature	>=200		23318	216263	239581	0.9026717477596303
+PTM	methylation_k	reconstruction	candidate site	literature	unmapped		0	18783	18783	1.0
+PTM	methylation_k	reconstruction	candidate site	tdl	Tbio		12045	711070	723115	0.9833428984324761
+PTM	methylation_k	reconstruction	candidate site	tdl	Tchem		20342	209769	230111	0.911599184741277
+PTM	methylation_k	reconstruction	candidate site	tdl	Tclin		450	46000	46450	0.9903121636167922
+PTM	methylation_k	reconstruction	candidate site	tdl	Tdark		951	146071	147022	0.993531580307709
+PTM	methylation_k	reconstruction	candidate site	tdl	unmapped		0	4040	4040	1.0
+PTM	methylation_r	reconstruction	candidate site	length	300-699		1657	203632	205289	0.9919284520846222
+PTM	methylation_r	reconstruction	candidate site	length	<300		139	49215	49354	0.9971836122705353
+PTM	methylation_r	reconstruction	candidate site	length	>=700		12947	296125	309072	0.9581100843816328
+PTM	methylation_r	reconstruction	candidate site	literature	0		0	200	200	1.0
+PTM	methylation_r	reconstruction	candidate site	literature	1-9		0	15287	15287	1.0
+PTM	methylation_r	reconstruction	candidate site	literature	10-49		402	185467	185869	0.9978371864054791
+PTM	methylation_r	reconstruction	candidate site	literature	50-199		4325	236071	240396	0.9820088520607664
+PTM	methylation_r	reconstruction	candidate site	literature	>=200		10016	102282	112298	0.9108087410283353
+PTM	methylation_r	reconstruction	candidate site	literature	unmapped		0	9665	9665	1.0
+PTM	methylation_r	reconstruction	candidate site	tdl	Tbio		5374	352581	357955	0.9849869396991242
+PTM	methylation_r	reconstruction	candidate site	tdl	Tchem		8723	99673	108396	0.9195265507952323
+PTM	methylation_r	reconstruction	candidate site	tdl	Tclin		107	23192	23299	0.9954075282200953
+PTM	methylation_r	reconstruction	candidate site	tdl	Tdark		539	70894	71433	0.992454467822995
+PTM	methylation_r	reconstruction	candidate site	tdl	unmapped		0	2632	2632	1.0
+PTM	phosphorylation_st	reconstruction	candidate site	length	300-699		107861	304936	412797	0.7387069188971819
+PTM	phosphorylation_st	reconstruction	candidate site	length	<300		8499	77632	86131	0.9013247262890248
+PTM	phosphorylation_st	reconstruction	candidate site	length	>=700		426989	276762	703751	0.3932669367432515
+PTM	phosphorylation_st	reconstruction	candidate site	literature	0		42	332	374	0.8877005347593583
+PTM	phosphorylation_st	reconstruction	candidate site	literature	1-9		2181	29279	31460	0.9306738715829624
+PTM	phosphorylation_st	reconstruction	candidate site	literature	10-49		115432	292285	407717	0.7168820529926395
+PTM	phosphorylation_st	reconstruction	candidate site	literature	50-199		267993	227875	495868	0.45954770221107233
+PTM	phosphorylation_st	reconstruction	candidate site	literature	>=200		153632	91642	245274	0.3736311227443594
+PTM	phosphorylation_st	reconstruction	candidate site	literature	unmapped		4069	17917	21986	0.8149276812517057
+PTM	phosphorylation_st	reconstruction	candidate site	tdl	Tbio		362093	415615	777708	0.5344100870763834
+PTM	phosphorylation_st	reconstruction	candidate site	tdl	Tchem		124050	89629	213679	0.4194562872345902
+PTM	phosphorylation_st	reconstruction	candidate site	tdl	Tclin		21246	29632	50878	0.5824128306930304
+PTM	phosphorylation_st	reconstruction	candidate site	tdl	Tdark		35417	120171	155588	0.7723667635036121
+PTM	phosphorylation_st	reconstruction	candidate site	tdl	unmapped		543	4283	4826	0.8874844591794446
+PTM	phosphorylation_y	reconstruction	candidate site	length	300-699		24544	74368	98912	0.7518602394047234
+PTM	phosphorylation_y	reconstruction	candidate site	length	<300		2190	19200	21390	0.8976157082748948
+PTM	phosphorylation_y	reconstruction	candidate site	length	>=700		77750	58381	136131	0.4288589667305757
+PTM	phosphorylation_y	reconstruction	candidate site	literature	0		4	32	36	0.8888888888888888
+PTM	phosphorylation_y	reconstruction	candidate site	literature	1-9		303	5721	6024	0.9497011952191236
+PTM	phosphorylation_y	reconstruction	candidate site	literature	10-49		19825	63873	83698	0.7631365146120577
+PTM	phosphorylation_y	reconstruction	candidate site	literature	50-199		51804	56660	108464	0.5223853075674878
+PTM	phosphorylation_y	reconstruction	candidate site	literature	>=200		31964	22096	54060	0.4087310395856456
+PTM	phosphorylation_y	reconstruction	candidate site	literature	unmapped		584	3567	4151	0.8593110093953265
+PTM	phosphorylation_y	reconstruction	candidate site	tdl	Tbio		65495	94606	160101	0.5909144852311978
+PTM	phosphorylation_y	reconstruction	candidate site	tdl	Tchem		28047	24605	52652	0.46731368229127096
+PTM	phosphorylation_y	reconstruction	candidate site	tdl	Tclin		5388	7808	13196	0.5916944528645044
+PTM	phosphorylation_y	reconstruction	candidate site	tdl	Tdark		5501	23848	29349	0.8125660158778834
+PTM	phosphorylation_y	reconstruction	candidate site	tdl	unmapped		53	1082	1135	0.9533039647577093
+PTM	sumoylation_k	reconstruction	candidate site	length	300-699		13579	175285	188864	0.9281017028126058
+PTM	sumoylation_k	reconstruction	candidate site	length	<300		819	46186	47005	0.9825763216679076
+PTM	sumoylation_k	reconstruction	candidate site	length	>=700		38981	279484	318465	0.8775972241847613
+PTM	sumoylation_k	reconstruction	candidate site	literature	0		0	137	137	1.0
+PTM	sumoylation_k	reconstruction	candidate site	literature	1-9		683	13395	14078	0.9514845858786759
+PTM	sumoylation_k	reconstruction	candidate site	literature	10-49		10408	165280	175688	0.9407586175492919
+PTM	sumoylation_k	reconstruction	candidate site	literature	50-199		21871	217328	239199	0.9085656712611675
+PTM	sumoylation_k	reconstruction	candidate site	literature	>=200		20312	95886	116198	0.8251949259023391
+PTM	sumoylation_k	reconstruction	candidate site	literature	unmapped		105	8929	9034	0.9883772415319902
+PTM	sumoylation_k	reconstruction	candidate site	tdl	Tbio		28416	318007	346423	0.9179731137944074
+PTM	sumoylation_k	reconstruction	candidate site	tdl	Tchem		16546	95904	112450	0.8528590484659849
+PTM	sumoylation_k	reconstruction	candidate site	tdl	Tclin		1475	20829	22304	0.9338683644189383
+PTM	sumoylation_k	reconstruction	candidate site	tdl	Tdark		6930	64852	71782	0.9034576913432337
+PTM	sumoylation_k	reconstruction	candidate site	tdl	unmapped		12	1363	1375	0.9912727272727273
+PTM	ubiquitination_k	reconstruction	candidate site	length	300-699		29419	134823	164242	0.8208801646351116
+PTM	ubiquitination_k	reconstruction	candidate site	length	<300		3148	34944	38092	0.9173579754279114
+PTM	ubiquitination_k	reconstruction	candidate site	length	>=700		103726	181107	284833	0.6358357353256119
+PTM	ubiquitination_k	reconstruction	candidate site	literature	0		0	134	134	1.0
+PTM	ubiquitination_k	reconstruction	candidate site	literature	1-9		22	14087	14109	0.9984407116025232
+PTM	ubiquitination_k	reconstruction	candidate site	literature	10-49		16022	151371	167393	0.9042851254234048
+PTM	ubiquitination_k	reconstruction	candidate site	literature	50-199		76588	127283	203871	0.6243310720995139
+PTM	ubiquitination_k	reconstruction	candidate site	literature	>=200		43411	49437	92848	0.5324508874719972
+PTM	ubiquitination_k	reconstruction	candidate site	literature	unmapped		250	8562	8812	0.9716295960054471
+PTM	ubiquitination_k	reconstruction	candidate site	tdl	Tbio		83845	223491	307336	0.727187833511206
+PTM	ubiquitination_k	reconstruction	candidate site	tdl	Tchem		41737	46756	88493	0.528358175222899
+PTM	ubiquitination_k	reconstruction	candidate site	tdl	Tclin		3637	15765	19402	0.8125450984434595
+PTM	ubiquitination_k	reconstruction	candidate site	tdl	Tdark		7072	63530	70602	0.8998328659244781
+PTM	ubiquitination_k	reconstruction	candidate site	tdl	unmapped		2	1332	1334	0.9985007496251874
+VEP	R1	benign_controls	missense SNV	length	300-699		3651	33642	37293	0.9020995897353391
+VEP	R1	benign_controls	missense SNV	length	<300		778	7589	8367	0.9070156567467431
+VEP	R1	benign_controls	missense SNV	length	>=700		7557	77166	84723	0.9108034418044687
+VEP	R1	benign_controls	missense SNV	length	unmapped		1870	16148	18018	0.8962148962148963
+VEP	R1	benign_controls	missense SNV	literature	0		0	4	4	1.0
+VEP	R1	benign_controls	missense SNV	literature	1-9		154	3623	3777	0.9592268996558115
+VEP	R1	benign_controls	missense SNV	literature	10-49		2942	28585	31527	0.9066831604656327
+VEP	R1	benign_controls	missense SNV	literature	50-199		5754	49155	54909	0.8952084357755559
+VEP	R1	benign_controls	missense SNV	literature	>=200		3277	38771	42048	0.9220652587519026
+VEP	R1	benign_controls	missense SNV	literature	unmapped		1729	14407	16136	0.8928482895389191
+VEP	R1	benign_controls	missense SNV	tdl	Tbio		8701	76680	85381	0.8980920813764186
+VEP	R1	benign_controls	missense SNV	tdl	Tchem		2180	24780	26960	0.9191394658753709
+VEP	R1	benign_controls	missense SNV	tdl	Tclin		715	7612	8327	0.9141347424042272
+VEP	R1	benign_controls	missense SNV	tdl	Tdark		459	9946	10405	0.9558865929841422
+VEP	R1	benign_controls	missense SNV	tdl	unmapped		1801	15527	17328	0.8960641735918744
+VEP	R2	benign_controls	missense SNV	length	300-699		9933	27360	37293	0.7336497466012388
+VEP	R2	benign_controls	missense SNV	length	<300		1829	6538	8367	0.7814031313493486
+VEP	R2	benign_controls	missense SNV	length	>=700		26597	58126	84723	0.6860710786917366
+VEP	R2	benign_controls	missense SNV	length	unmapped		4938	13080	18018	0.7259407259407259
+VEP	R2	benign_controls	missense SNV	literature	0		0	4	4	1.0
+VEP	R2	benign_controls	missense SNV	literature	1-9		219	3558	3777	0.9420174741858618
+VEP	R2	benign_controls	missense SNV	literature	10-49		6181	25346	31527	0.8039458242141656
+VEP	R2	benign_controls	missense SNV	literature	50-199		17908	37001	54909	0.6738603871860716
+VEP	R2	benign_controls	missense SNV	literature	>=200		14523	27525	42048	0.6546090182648402
+VEP	R2	benign_controls	missense SNV	literature	unmapped		4466	11670	16136	0.7232275656916212
+VEP	R2	benign_controls	missense SNV	tdl	Tbio		26070	59311	85381	0.6946627469811785
+VEP	R2	benign_controls	missense SNV	tdl	Tchem		8795	18165	26960	0.6737759643916914
+VEP	R2	benign_controls	missense SNV	tdl	Tclin		2943	5384	8327	0.6465713942596373
+VEP	R2	benign_controls	missense SNV	tdl	Tdark		709	9696	10405	0.9318596828447862
+VEP	R2	benign_controls	missense SNV	tdl	unmapped		4780	12548	17328	0.724145891043398
+VEP	R3	benign_controls	missense SNV	length	300-699		15831	21462	37293	0.5754967420159279
+VEP	R3	benign_controls	missense SNV	length	<300		2628	5739	8367	0.6859089279311581
+VEP	R3	benign_controls	missense SNV	length	>=700		58058	26665	84723	0.31473153689080885
+VEP	R3	benign_controls	missense SNV	length	unmapped		8174	9844	18018	0.5463425463425463
+VEP	R3	benign_controls	missense SNV	literature	0		0	4	4	1.0
+VEP	R3	benign_controls	missense SNV	literature	1-9		84	3693	3777	0.977760127084988
+VEP	R3	benign_controls	missense SNV	literature	10-49		8800	22727	31527	0.7208741713451962
+VEP	R3	benign_controls	missense SNV	literature	50-199		34669	20240	54909	0.3686098818044401
+VEP	R3	benign_controls	missense SNV	literature	>=200		34526	7522	42048	0.1788907914764079
+VEP	R3	benign_controls	missense SNV	literature	unmapped		6612	9524	16136	0.590233019335647
+VEP	R3	benign_controls	missense SNV	tdl	Tbio		50823	34558	85381	0.4047504714163573
+VEP	R3	benign_controls	missense SNV	tdl	Tchem		19092	7868	26960	0.291839762611276
+VEP	R3	benign_controls	missense SNV	tdl	Tclin		6792	1535	8327	0.18434009847484087
+VEP	R3	benign_controls	missense SNV	tdl	Tdark		594	9811	10405	0.94291206150889
+VEP	R3	benign_controls	missense SNV	tdl	unmapped		7390	9938	17328	0.573522622345337

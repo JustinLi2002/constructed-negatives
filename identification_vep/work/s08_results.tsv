@@ -1,0 +1,20 @@
+A	B	row	delta	lo	hi	replicates	n_neg	genes	analysed	auroc_A	auroc_B	label
+pg_BayesDel (addAF)	pg_BayesDel (noAF)	D_O_R1 (s04)	0.015486780935466848	0.013496209796321702	0.01765141065791514	1000.0						
+pg_BayesDel (addAF)	pg_BayesDel (noAF)	D_target (s04)	0.0226481722410643									
+pg_BayesDel (addAF)	pg_BayesDel (noAF)	D_vus (s05)	0.0033748560000288	0.0014649256184136	0.0053975069257681							
+pg_BayesDel (addAF)	pg_BayesDel (noAF)	newly_benign_O					0.0	0.0	False			
+pg_BayesDel (addAF)	pg_BayesDel (noAF)	newly_benign_U					4.0	4.0	False			
+pg_BayesDel (addAF)	pg_BayesDel (noAF)	newly_benign_all					4.0	4.0	False			
+am	ESM1b_comb	D_O_R1 (s04)	0.03318074382838154	0.02895576011913898	0.03799469375144303	1000.0						
+am	ESM1b_comb	D_target (s04)	0.03353900153681644									
+am	ESM1b_comb	D_vus (s05)	0.0242870860076059	0.0172345557296965	0.0321326274502196							
+am	ESM1b_comb	newly_benign_O					0.0	0.0	False			
+am	ESM1b_comb	newly_benign_U					15.0	14.0	False			
+am	ESM1b_comb	newly_benign_all					15.0	14.0	False			
+am	revel	D_O_R1 (s04)	-0.008132624961908252	-0.010612042215891728	-0.0058509434469414204	1000.0						
+am	revel	D_target (s04)	-0.008760722751722239									
+am	revel	D_vus (s05)	-0.0100570417748665	-0.0133551397835853	-0.0070161779504363							
+am	revel	newly_benign_O					1.0	1.0	False			
+am	revel	newly_benign_U	-0.01586497103875828	-0.0237509205555747	-0.007874537340886431	1000.0	4152.0	716.0	True	0.9287160152647133	0.9445809863034715	
+am	revel	newly_benign_all	-0.015860793229073744	-0.023745212784833106	-0.007862462167275165	1000.0	4153.0	717.0	True	0.9287282084825316	0.9445890017116053	
+am	revel	label_all_vs_R1_O										amplification

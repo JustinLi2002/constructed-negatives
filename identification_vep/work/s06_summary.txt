@@ -1,0 +1,23 @@
+Baseline release: <PARENT>\identification_vep\data\clinvar_20231203\clinvar_20231203.vcf.gz
+ClinVar records read: 2,336,931; distinct VariationIDs: 2,336,931; VariationIDs on more than one line: 0
+missense SNV records: 1,191,453
+
+class x stars (missense SNVs):
+  P     total=   54,508  0*=12,934  1*=27,207  2*=12,682  3*=1,677  4*=8
+  B     total=   92,114  0*=1,202  1*=66,780  2*=23,237  3*=895
+  VUS   total=  974,239  0*=7,852  1*=820,595  2*=144,439  3*=1,353
+  CONF  total=   63,444  0*=155  1*=63,289
+  OTHER total=    6,785  0*=6,513  1*=59  2*=139  3*=52  4*=22
+  NONE  total=      363  0*=363
+
+Cohort (missense SNV, VUS, >=1 star, VariationID unique): 966,387
+  O (baseline af_max > 1%, R1-eligible): 26
+  U (af_max <= 1% or no record, excluded by R1): 966,361
+  excluded as duplicated VariationIDs: 0
+  baseline strata: k0=879,615, k1=60,370, k2=25,741, k3=635, k4=17, k5=9
+Baseline VUS with 0 stars (outside the cohort): O 20, U 7,832
+
+CLNREVSTAT values outside the star map (all records; counted as 0 stars):
+  no_assertion_criteria_provided: 50,635
+  no_assertion_provided: 10,341
+  no_interpretation_for_the_single_variant: 724

@@ -1,0 +1,7 @@
+ClinVar missense SNVs: 2,595,709 (2,595,709 distinct keys); loaded in 9 s
+AlphaMissense rows: 71,697,556; ClinVar keys scored: 2,511,592; keys with >1 row: 29,581; proteins rebuilt: 19,117; 209 s
+REVEL rows: 82,100,677; ClinVar keys scored: 2,569,298; 138 s
+ESM1b CSV rows: 75,025; ClinVar keys matched: 59,505; with ESM1b score: 59,483; with EVE: 48,906
+ProteinGym proteins: 2,525; mapped to exactly one UniProt: 2,174; ambiguous: 0; variants: 62,727; with a ClinVar record: 53,804; 19 s
+ProteinGym score columns (30): ClinPred, DANN, MutationTaster, CADD, FATHMM, LRT, LIST-S2, PrimateAI, MutPred, MutationAssessor, SIFT4G, SIFT, PolyPhen2 (HDIV), MPC, Provean, DEOGEN2, PolyPhen2 (HVAR), gMVP, VARITY (R), VARITY (ER), BayesDel (addAF), BayesDel (noAF), REVEL, VEST4, MetaRNN, TranceptEVE_L, GEMME, EVE, ESM1b, PoET
+exit 0
