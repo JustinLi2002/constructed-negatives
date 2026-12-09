@@ -1,7 +1,11 @@
 # Constructed negatives determine the population a benchmark can rank over
 
-Analysis code for Paper, using reconstructed data and predictions from
-[`ptm-audit`](https://github.com/JustinLi2002/ptm-audit). License: **MIT**.
+Analysis code for the paper *Quantifying the scope of model rankings under
+negative-sampling rules in biological benchmarks*. The reconstructed
+modification-site data and predictions come from the earlier audit (Li and
+Yu, bioRxiv 2026,
+[doi:10.64898/2026.12.06.770618](https://doi.org/10.64898/2026.12.06.770618);
+code in [`ptm-audit`](https://github.com/JustinLi2002/ptm-audit)). License: **MIT**.
 
 ## What is measured
 
@@ -44,9 +48,10 @@ python make_figures.py
 
 Expected: condition-isolation checks, four scope tests and the support-unit
 counterexample pass; verification checks 792 run/depth rows, 48 input hashes
-and all 16 rows of Table 1. Five PNGs are written to `figures/`: three main
-figures and two Extended Data figures. These saved-result checks/redraws take
-seconds on a workstation, without external prediction files.
+and all 16 rows of Additional file 1: Table S1. Six PNGs are written to
+`figures/`: Additional file 1: Figs. S1–S3 and earlier layouts of Figs. 1–3
+(see the map below). These saved-result checks/redraws take seconds on a
+workstation, without external prediction files.
 
 ## External data
 
@@ -82,29 +87,53 @@ positive graph is not supplied here.
 
 ## Script-to-result map
 
+Numbers refer to the current manuscript: Figs. 1–5 and Tables 1–3 are in the
+main text; Tables S1–S14, Figs. S1–S3 and Notes S1–S2 are in its Additional
+file 1. Numbers used up to v1.7.0 are given as "earlier". Table 3 is
+assembled from Tables S1(B), S4–S8 and S13.
+
 | Script | Output / manuscript role | Inputs and compute |
 |---|---|---|
-| `scope_reanalysis.py` | Table 1, Fig. 1b/2b/2c; per-run, per-depth, coverage, summary, hash manifest | FASTA, rebuilt sites, 48 prediction files; CPU/I/O, no training |
+| `scope_reanalysis.py` | Tables S1 and S12, modification-site rows of Table 1, values in Figs. 1b and 2a–c; per-run, per-depth, coverage, summary, hash manifest (earlier: Table 1, Fig. 1b/2b/2c) | FASTA, rebuilt sites, 48 prediction files; CPU/I/O, no training |
 | `prediction_files.py` | Condition-aware indexing; duplicate rejection and shuffled-control isolation | Filenames; seconds |
 | `measured_c.py` | Compact per-split regional effects | Rebuilt sites and predictions; CPU/I/O |
-| `deployment_scope.py` | Reference screen (A) and conditional scenario (B), no measured C | FASTA and annotations; CPU/I/O |
-| `ptm_guarantee.py`, `ranking_identification.py` | Published-gap scenarios and 42 channel comparisons, Fig. 2a | Earlier audit checkout; not reconstruction certificates |
-| `metric_linearity.py` | AUROC/average-precision arithmetic diagnostic, ED Fig. 2b | Rebuilt sites and baseline predictions; CPU/I/O |
+| `deployment_scope.py` | Reference screen (Table S1(A)) and conditional scenario (Table S12), no measured C; called by `scope_reanalysis.py` | FASTA and annotations; CPU/I/O |
+| `ptm_guarantee.py`, `ranking_identification.py` | Published-gap scenarios and the 42 channel comparisons (Results), Fig. 2a | Earlier audit checkout; not reconstruction certificates |
+| `metric_linearity.py` | AUROC/average-precision arithmetic diagnostic, Fig. S1b (earlier: ED Fig. 2b) | Rebuilt sites and baseline predictions; CPU/I/O |
 | `shift_check_ptm.py` | Per-split within-O shift | Replica/rebuilt evaluations; CPU/I/O |
 | `shift_check.py` | Controlled PPI decomposition, Fig. 1c | STRING graph and controlled features; model fitting |
-| `identification_bound.py` | Synthetic threshold/shape experiments, ED Fig. 1 | Self-contained; full twenty-seed grid includes fitting |
-| `cl3_exclusion.py` | Eligible partners by degree, Fig. 3 / ED Table 1 | Edge list; graph size determines time/memory |
-| `support_unit_audit.py` | `results_support_unit.tsv`, pair coverage and inclusive cutoff | Saved per-protein counts; seconds |
-| `ddb_sampling.py` | Degree-composition taxonomy evidence | Edge list; graph-dependent |
-| `ppi_consequence.py` | Controlled PPI effects, ED Fig. 2a; optional per-seed output | Edge list; full grid includes model fitting |
-| `threshold_tradeoff.py` | Contamination sensitivity, ED Fig. 2c | Rebuilt sites and external `fn_sensitivity.py` |
-| `reversal_bound.py` | Identity (2) and reversal threshold on STRING ≥700, three seeds (`results_reversal_bound.txt`); helpers imported by `shift_check.py` | Edge list; includes model fitting |
-| `bootstrap_effects.py` | Protein bootstrap intervals for Table 1(C), ED Table 2 (`results_bootstrap_means.tsv`, `results_bootstrap_splits.tsv`) | Rebuilt sites and 48 prediction files; CPU, a few minutes |
-| `calibrate_cstar.py` | Within-O depth-tier scale *h* (and an RMS alternative) for the break-even difference, with a protein bootstrap paired to `bootstrap_effects.py`; Fig. 2c, ED Table 3 (`results_calibration_summary.tsv`, `_runs.tsv`, `_tiers.tsv`, `_bootstrap.tsv`; two to four tiers) | Rebuilt sites and 48 prediction files; CPU, several minutes |
-| `recsys_kcore_scope.py` | Five-core recommendation benchmarks: recomputes each Amazon Reviews 2023 five-core from the unfiltered release, checks it against the published one, and reports *W*, *d_min* and retained shares (`results_recsys_kcore.tsv`, ED Table 4) | Public 0-core and 5-core rating-only files (download separately); CPU, minutes |
-| `make_figures.py` | All six PNGs, including the depth profile (ED Fig. 3) recovered from the archived depth scan | Saved tables; seconds |
-| `verify_scope_review.py` | Numeric/provenance/Table 1 checks | Saved outputs; seconds |
-| `real_model_ppi/scripts/analyze.py`, `analyze_tt.py` | Released-predictor test, ED Table 5 (`real_model_ppi/results/analysis_4610895.json`, `analysis_tt_4613624.json`) | Saved per-pair scores; seconds |
+| `identification_bound.py` | Synthetic threshold/shape experiments, Fig. S3 (earlier: ED Fig. 1) | Self-contained; full twenty-seed grid includes fitting |
+| `cl3_exclusion.py` | Eligible partners by degree, Fig. 3; counts used for Tables 2 and S2 (earlier: Fig. 3 / ED Table 1) | Edge list; graph size determines time/memory |
+| `support_unit_audit.py` | `results_support_unit.tsv`, pair coverage and inclusive cutoff, Table S2 | Saved per-protein counts; seconds |
+| `ddb_sampling.py` | Degree-composition evidence for the random-pairing and degree-balanced rows of Table 2 | Edge list; graph-dependent |
+| `ppi_consequence.py` | Controlled PPI effects, Fig. S1a (earlier: ED Fig. 2a); optional per-seed output | Edge list; full grid includes model fitting |
+| `threshold_tradeoff.py` | Contamination sensitivity, Fig. S1c (earlier: ED Fig. 2c) | Rebuilt sites and external `fn_sensitivity.py` |
+| `reversal_bound.py` | Identity (M2) and reversal threshold on STRING ≥700, three seeds (`results_reversal_bound.txt`); helpers imported by `shift_check.py` (earlier: identity (2)) | Edge list; includes model fitting |
+| `bootstrap_effects.py` | Protein bootstrap intervals for Tables S1(B) and S13 and Fig. 2b (`results_bootstrap_means.tsv`, `results_bootstrap_splits.tsv`) (earlier: Table 1(C), ED Table 2) | Rebuilt sites and 48 prediction files; CPU, a few minutes |
+| `calibrate_cstar.py` | Within-O depth-tier scale *h* (and an RMS alternative) for the break-even difference, with a protein bootstrap paired to `bootstrap_effects.py`; Fig. 2c, Table S8 (earlier: ED Table 3) (`results_calibration_summary.tsv`, `_runs.tsv`, `_tiers.tsv`, `_bootstrap.tsv`; two to four tiers) | Rebuilt sites and 48 prediction files; CPU, several minutes |
+| `recsys_kcore_scope.py` | Five-core recommendation benchmarks: recomputes each Amazon Reviews 2023 five-core from the unfiltered release, checks it against the published one, and reports *W*, *d_min* and retained shares (`results_recsys_kcore.tsv`; earlier ED Table 4, not part of the current manuscript) | Public 0-core and 5-core rating-only files (download separately); CPU, minutes |
+| `make_figures.py` | Six PNGs: Figs. S1–S3 (`fig5_consequence.png`, `fig6_depth_profile.png`, `fig3_restrictions.png`; the depth profile is recovered from the archived depth scan) and earlier layouts of Figs. 1–3 (`fig1_mechanism.png`, `fig2_identified.png`, `fig4_taxonomy.png`) (earlier: all six PNGs; depth profile ED Fig. 3) | Saved tables; seconds |
+| `identification_retarget/gb_figures/make_figures_gb.py` | Figs. 1–3 as PDF (`Figure_1.pdf` to `Figure_3.pdf`): `figure1()`, `figure2()` and `figure4()` of `make_figures.py` with larger labels for a 170 mm page width | Saved tables; seconds |
+| `verify_scope_review.py` | Numeric/provenance/Table S1 checks (earlier: Table 1) | Saved outputs; seconds |
+| `real_model_ppi/scripts/analyze.py`, `analyze_tt.py` | Released-predictor test, Table S4 (`real_model_ppi/results/analysis_4610895.json`, `analysis_tt_4613624.json`) (earlier: ED Table 5) | Saved per-pair scores; seconds |
+| `identification_vep/scripts/s01_clinvar_missense.py` to `s05_vus_target.py` | Variant target, regional comparisons and VUS-matched weighting: Tables S5 and S6, variant rows of Table 1 | See the section on these analyses below |
+| `identification_vep/scripts/s06_baseline_cohort.py` to `s08_newly_benign.py` | Variant time split: Tables S9 and S14, Note S1 | See below |
+| `identification_go/scripts/` | Gene Ontology time split: Additional file 3, Gene Ontology row of Table 1 | See below |
+| `paper2_biology_followup/vep_ranks.py` | Ranking of 31 variant predictors, Note S2 | See below |
+| `paper2_biology_followup/final_profiles/complete_profiles.py` | Coverage profiles, Table S10 and Additional file 4 | See below |
+| `paper2_retarget_figures/make_new_figures.py` | Figs. 4 and 5 (`fig_later_labels.pdf`, `fig_rule_profiles.pdf`) | Result files of the folders above; seconds |
+| `identification_retarget/ap_posthoc/` | Post hoc average-precision check, Table S7 | See below |
+| `identification_retarget/scripts/build_supp_table6.py` | Table S11 and the values in Additional file 2 | `results_scope_review_perrun.tsv`; seconds |
+
+Table S3 is read from `results_upna_released.txt`: UPNA-PPI's released
+negatives, with protein degrees from BioGRID physical human.
+
+Run both figure scripts from the repository root. `make_figures_gb.py` writes
+its PDFs next to itself unless `FIGURE_OUT` is set, for example
+`FIGURE_OUT=figures python identification_retarget/gb_figures/make_figures_gb.py 1 2 3`.
+With matplotlib 3.11.0, both scripts reproduce the manuscript's figure files
+byte for byte (the PDFs apart from their creation date); other matplotlib
+versions lay out text slightly differently.
 
 Full external-data runtimes have not been benchmarked consistently. A
 synthetic-sweep runtime should not be interpreted as a graph-processing time.
@@ -130,7 +159,7 @@ python bootstrap_effects.py --base /path/to/HRP --out results_bootstrap
 python calibrate_cstar.py --base /path/to/HRP --out results_calibration
 ```
 
-Table 1 averages three separately evaluated split-specific ensemble statistics.
+Table S1(B) averages three separately evaluated split-specific ensemble statistics.
 Seven tasks reverse sign in all three splits; phosphorylation Y retains its
 sign. Among six initialization-specific comparisons, ubiquitination has one
 exception. These are empirical observations, not confidence guarantees.
@@ -145,7 +174,7 @@ that component before running the threshold analysis.
 `real_model_ppi/` holds the test with three released interaction predictors
 (TUnA-R, D-SCRIPT and Topsy-Turvy) on STRING ≥700: the dated design and its
 amendments, the target and samples, the cluster scripts, gate records, per-pair
-scores and the analyses behind Extended Data Table 5. `real_model_ppi/README.md`
+scores and the analyses behind Additional file 1: Table S4. `real_model_ppi/README.md`
 describes the layout and how to rerun each step. In that folder, personal paths,
 host names and account names were replaced by placeholders.
 
