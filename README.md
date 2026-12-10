@@ -1,7 +1,7 @@
-# Constructed negatives determine the population a benchmark can rank over
+# How negative-sampling rules limit the scope of model rankings in biological benchmarks
 
-Analysis code for the paper *Quantifying the scope of model rankings under
-negative-sampling rules in biological benchmarks*. The reconstructed
+Analysis code for the paper *How negative-sampling rules limit the scope of
+model rankings in biological benchmarks*. The reconstructed
 modification-site data and predictions come from the earlier audit (Li and
 Yu, bioRxiv 2026,
 [doi:10.64898/2026.12.06.770618](https://doi.org/10.64898/2026.12.06.770618);
