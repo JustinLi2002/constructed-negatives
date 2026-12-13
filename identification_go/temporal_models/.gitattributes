@@ -1,0 +1,3 @@
+# Preserve study plan hashes and archived output bytes across platforms.
+* -text
+out/** -text

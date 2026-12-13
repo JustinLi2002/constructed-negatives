@@ -1,0 +1,23 @@
+{
+  "identification_vep/work/am_sequences.tsv.gz": "4ce3c7e22184925906f9fa497b3f72d88f8f7c2cbc29d7e561f5a8a5e76a3880",
+  "identification_go/work/g02_gpi_per_term.parquet": "18e8b163fd82b41e4b0f98c76e0714a198cda6482f82208a54fe25b2497f603e",
+  "identification_go/work/gaf_t0.parquet": "6c62300d150f6d0c9ad18c3056887d97e5b7b76e9910b2a5c44e8a2aff0e0841",
+  "identification_go/work/gaf_t1.parquet": "582a275db0ba10a70aaedf6047fefc81fc2b18b8671843eaed0c86525854b3df",
+  "identification_go/work/gpi.parquet": "92902b937118ad201d5ca42b44dc69d706e34a396da280e2cd28667a353ac556",
+  "identification_go/work/obo_alt.parquet": "853fddce1b6c640acd2036e0e9f4109acbe7f67a2241e567e3990caafd530df6",
+  "identification_go/work/obo_edges.parquet": "ee01ebd4b99a4364665346dc17936dcf39e27dadbd5f189a0c52cf10f1c88219",
+  "identification_go/work/obo_terms.parquet": "a675eaf3b71546243c6ee42aac835fc7bbac8d57bbcf56ddc5a1eaf37d69bd3f",
+  "identification_go/temporal_models/work/query.fa": "a7afa35a8b76a657536cf47c1f5f81778d4b84c4c30225992443b662f414312d",
+  "identification_go/temporal_models/work/esm.npy": "1e9add1b63a6ddcaaff16dbd83f64046a543f7404b41ca466ce56f73473f9d07",
+  "identification_go/temporal_models/work/hits.tsv": "fc97a69b7bde9e80f2a88e112521f61bbbaf26fe6eef9b8b87cc964594e1c55b",
+  "identification_go/temporal_models/resources/diamond.exe": "c092a2308de156cc154d4220069d6ba55654b53272e9b9dd80c1514b506486d4",
+  "identification_retarget/negscope/src/negscope/__init__.py": "c411c1a4cb499bc16baff51bdf9d0165444db08517f82427f2842896450da6d3",
+  "identification_retarget/negscope/src/negscope/__main__.py": "4b1afbca74a10abc3cff7b4e5a11b558bf619e45b89709faf9225a474a2a250f",
+  "identification_retarget/negscope/src/negscope/analysis.py": "d5fecf642507cb3d0a1720e15e1e64678910990ae47daf49b86e92b72bb086a3",
+  "identification_retarget/negscope/src/negscope/cli.py": "df3dea60ed9f2e43e0566909a43653f9ccdb2a682147154401878f5d3cc6b15a",
+  "identification_retarget/negscope/src/negscope/core.py": "09caa750b7f1f5fcdaa69861e039c4ff239ee06ee66725dd071bd92058f96f94",
+  "identification_retarget/negscope/src/negscope/metrics.py": "787a53ab5c7fbaa2c12c5550a8ced0f23b72af36b462c2eaae1275c483eb3a74",
+  "identification_retarget/negscope/src/negscope/report.py": "94bd5a48053d730de17570a54eec6b862a4935a3578baa52164cbaf0b681c904",
+  "identification_retarget/negscope/src/negscope/selftest.py": "93e8d3b8c9a957048915062abf416b55dd62fb7e0ac5330e5ea52d4dc46e55ff",
+  "identification_retarget/negscope/src/negscope/table.py": "da3bae810c8ede647f4a107b43263a0429d4444528f52d19e1dfa14a50dc0381"
+}

@@ -1,0 +1,6 @@
+/work/
+/resources/*
+!/resources/sources.json
+/out/sequence_coverage.tsv
+/out/go_model_comparison.png
+__pycache__/

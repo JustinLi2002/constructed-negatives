@@ -1,0 +1,22 @@
+{
+  "diamond-windows.zip": {
+    "source": "https://github.com/bbuchfink/diamond/releases/download/v2.2.9/diamond-windows.zip",
+    "bytes": 3476864,
+    "sha256": "72c38e1bf0e0822389f72192ec284479ea8df92ad89435b38a38a04e412006b3"
+  },
+  "config.json": {
+    "source": "https://huggingface.co/facebook/esm2_t12_35M_UR50D/resolve/6fbf070e65b0b7291e7bbcd451118c216cff79d8/config.json",
+    "bytes": 778,
+    "sha256": "ae07364efa51e0fa1d81da3fe608f6d948abdbbb69785ba6e1df379a458e58ee"
+  },
+  "vocab.txt": {
+    "source": "https://huggingface.co/facebook/esm2_t12_35M_UR50D/resolve/6fbf070e65b0b7291e7bbcd451118c216cff79d8/vocab.txt",
+    "bytes": 93,
+    "sha256": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+  },
+  "model.safetensors": {
+    "source": "https://huggingface.co/facebook/esm2_t12_35M_UR50D/resolve/6fbf070e65b0b7291e7bbcd451118c216cff79d8/model.safetensors",
+    "bytes": 136008798,
+    "sha256": "e35647818e0e064351d4531ed480d225a002567b4b2b93ad3a9246d753150fc0"
+  }
+}

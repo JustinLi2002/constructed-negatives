@@ -7,6 +7,27 @@ Yu, bioRxiv 2026,
 [doi:10.64898/2026.12.06.770618](https://doi.org/10.64898/2026.12.06.770618);
 code in [`ptm-audit`](https://github.com/JustinLi2002/ptm-audit)). License: **MIT**.
 
+## Predicting later Gene Ontology annotations (v1.9.0)
+
+The [time-split analysis](identification_go/temporal_models/README.md) includes
+instructions, study plans, model scoring, results, and independent checks.
+It evaluates the acquisition of a recorded experimental annotation. A control
+lacked this event at the end of follow-up. Its biological function can still
+be unknown.
+
+- Figure 1 covers later labels and Figure 4 covers biological profiles. Both
+  use `paper2_retarget_figures/make_new_figures.py`.
+- Figure 2 uses `identification_go/temporal_models/figure.py`. Its inputs
+  distinguish pooled comparisons from comparisons within GO terms. The
+  GO rows of Tables 1 and 3 use the sequence-covered population in
+  `identification_go/temporal_models/out/pooled.tsv` for the model analysis.
+- The interaction figure uses `identification_retarget/gb_figures/make_figures_gb.py`
+  (Figure 3). The matched-protein and shared-term checks in Figure 5 use the
+  separate reproducibility bundle in Additional file 5.
+
+Archived scripts keep their original output names. The older map below
+documents earlier analyses, including experiments outside the current paper.
+
 ## What is measured
 
 `W` is the excluded candidate-negative mass in a specified target. The
@@ -85,7 +106,7 @@ the node-versus-pair audit and plotted summaries. UPNA-PPI's negative set is
 in [its source repository](https://github.com/alxndgb/UPNA-PPI); its proprietary
 positive graph is not supplied here.
 
-## Script-to-result map
+## Historical script-to-result map
 
 Numbers refer to the current manuscript: Figs. 1–5 and Tables 1–3 are in the
 main text; Tables S1–S14, Figs. S1–S3 and Notes S1–S2 are in its Additional
