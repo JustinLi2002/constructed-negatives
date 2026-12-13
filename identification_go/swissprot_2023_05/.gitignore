@@ -1,0 +1,6 @@
+sources/
+*/work/
+*/logs/
+__pycache__/
+*.zip
+bundle.sha256

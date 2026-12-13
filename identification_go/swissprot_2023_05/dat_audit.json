@@ -1,0 +1,11 @@
+{
+  "n_all": 570420,
+  "human_dat_fasta_identical": 20428,
+  "identical_query_sequences": 20334,
+  "absent_primary_reviewed": [
+    "A0A8V8TNH8",
+    "A0A8V8TPE2"
+  ],
+  "secondary_not_used": {},
+  "other_human_entries": 94
+}

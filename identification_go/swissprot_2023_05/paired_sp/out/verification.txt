@@ -1,0 +1,7 @@
+Inputs and plan hashes OK
+Full phase-0 counts checked during construction for each term under each rule
+Donor sets matched independent sorts for 72 queries per retrieval model
+Negscope controls: 90 comparisons of quantities, max error 1.221e-15
+Direct uncompressed sklearn checks on common terms: 18, max error 2.22e-16
+All term-level tie partitions, protein-resampling and within-term point estimates, 6,006 bootstrap and original identities passed.
+All targets matched across eligibility rules. No model was refit in the follow-up analysis.

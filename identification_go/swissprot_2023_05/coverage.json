@@ -1,0 +1,33 @@
+{
+  "human_canonical": 20428,
+  "gpi": 20595,
+  "non_standard_residues": {
+    "U": 36
+  },
+  "failed_95pct": 0,
+  "sp": 20334,
+  "am": 19039,
+  "shared": 18979,
+  "sp_length": 11374919,
+  "am_length": 10840111,
+  "X_am": 19044,
+  "same_length": 18624,
+  "exact": 0,
+  "same_rest": 18479,
+  "all_observed_match": 18481,
+  "am_first_X_sp_M": 18970,
+  "observed": 10721125,
+  "mismatch": 261,
+  "full_sp": {
+    "n": 20334,
+    "sha256": "b45222fbcfaaff6d2b478a5a88642782816343def968af3fb15f19b41ef1346d"
+  },
+  "paired_sp": {
+    "n": 18979,
+    "sha256": "5ddb11415d35edc51155070bec08b033d0d5931ef22e664db39e57a3872bb7db"
+  },
+  "paired_am": {
+    "n": 18979,
+    "sha256": "38166901345f0b67f4f575aec18c6c83b80f83f54b5b123677e05fe84512a3ab"
+  }
+}

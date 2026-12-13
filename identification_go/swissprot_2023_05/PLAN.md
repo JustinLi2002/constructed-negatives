@@ -1,0 +1,18 @@
+# Swiss-Prot 2023_05 reanalysis of retrospective GO annotation prediction
+
+This is a post hoc robustness extension to the GO experiment in constructed-negatives v1.9.0. The original outcomes, the 298-term reversal and its dependence on weighting/namespace, the leading X in every reconstructed sequence and the comparison with the Bernett-distributed FASTA are already known. This plan will be hashed before examining new model scores. These local records are not public preregistration.
+
+## Inputs
+
+Use UniProtKB/Swiss-Prot release 2023_05, dated 8 November 2023, before the GOA release 220 baseline of 4 December 2023. Extract canonical human sequences (OX=9606) from uniprot_sprot.fasta.gz in the official archived release. Require an exact primary accession match to a baseline GOA 220 canonical protein. Do not impute proteins from later releases, use alternative isoforms or map secondary IDs. Keep archived amino acids exactly as supplied, including U where present. Tabulate sequence lengths, unusual residues, exact matches, agreement at jointly observed positions and missingness. Apply the original >=95% standard-residue gate as a coverage check and retain all matched Swiss-Prot sequences passing this gate.
+
+## Target and paired analyses
+
+Use the v1.9.0 time split, GO propagation, 14,233 terms, positivity definition, SB and SIB rules only on controls, and all original scoring and estimation decisions. Cases are new experimental annotations as of the later snapshot. A control has no recorded gain and its biological status may remain unknown.
+
+* full_sp: candidate replacement analysis on all usable sequences from the official release. The GOA coverage-only analysis stays on all 20,595 baseline proteins.
+* paired_sp and paired_am: exactly the intersection of full_sp and the original 19,039 proteins, with the same accessions in the same order for the two runs. Both donor and query sets are restricted. Use the unmodified archived sequences and the original reconstructed sequences respectively. Use each source's fixed per-protein embedding from its full inference, subset by accession after exact sequence checks. Rerun alignment in each database, exclude identical sequences under each source, repeat donor retrieval and refit the baseline-only history slope. Use identical protein bootstrap and term bootstrap draws in the paired analyses. This compares consequences of input source conditional on coverage, including differences in exact-sequence exclusion, neighbours and fitting.
+
+Keep both contrasts, the four changes in pooled AUROC gaps with 95% and Bonferroni 98.75% paired protein bootstrap intervals, each gap, W, h, c, break-even and unrestricted limits. Retain the original direct-case, available-neighbour and namespace checks. For comparing sequence sources compute paired differences (official minus reconstructed) on the intersection and paired percentile bootstrap intervals for pooled gaps and their changes. Always show the full and matched estimates separately.
+
+Reapply the original secondary threshold of >=10 cases per term and >=20 controls in each region of both rules. Do not require 298 terms. Compare equal-term with pooled on the same terms. Report term resampling, protein resampling, alternative weighting and all namespace omissions. Include a fixed original-term sensitivity for the secondary history comparison on the official full set wherever both regional samples are defined. For paired runs check term-by-term equality of all denominators. Report changes in signs, estimates and intervals regardless of the original findings. No new model, tuning, wet-lab claim or prospective validation. All runs are segregated from the original and from the submission folder.

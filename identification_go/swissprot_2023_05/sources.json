@@ -1,0 +1,10 @@
+{
+  "url": "https://ftp.uniprot.org/pub/databases/uniprot/previous_releases/release-2023_05/knowledgebase/uniprot_sprot-only2023_05.tar.gz",
+  "size": 1609024157,
+  "sha256": "ed37cd0c258414e3606ed979300c7c53d4d933456cdfa29ebb88bfb7003cc9dd",
+  "members": {
+    "uniprot_sprot.dat.gz": "e88572ade3390fbd789d2e5e674fc0fe16b9c11b58d377af87c759f03132ec51",
+    "uniprot_sprot.fasta.gz": "d07fcd2d511aa7af1f6b4086c2e08e237f4eeba835fef8f573565a0808147715"
+  },
+  "utc": "2026-12-13T18:23:09.205886+00:00"
+}

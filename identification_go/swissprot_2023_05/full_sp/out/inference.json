@@ -1,0 +1,8 @@
+{
+  "torch": "2.11.0+cu128",
+  "transformers": "5.27.0",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "dtype": "bfloat16",
+  "parts": 23380,
+  "residues": 11374919
+}
