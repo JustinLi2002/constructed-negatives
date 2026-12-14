@@ -7,6 +7,16 @@ Yu, bioRxiv 2026,
 [doi:10.64898/2026.12.06.770618](https://doi.org/10.64898/2026.12.06.770618);
 code in [`ptm-audit`](https://github.com/JustinLi2002/ptm-audit)). License: **MIT**.
 
+## Metric bounds and possible hidden interactions (v1.11.0)
+
+[Figure 6 and Tables S19 and S20](identification_retarget/metric_sensitivity/README.md)
+use [negscope 0.2.0](https://doi.org/10.5281/zenodo.25176417) to examine
+how missing scores affect partial ROC area and average precision. For three
+interaction-model pairs, the analysis also measures how many potential
+hidden positives would have to be removed to change the target ranking or
+the signed change in the AUROC gap. The figure can be regenerated from
+aggregate tables without downloading any predictor scores.
+
 ## Predicting later Gene Ontology annotations with Swiss-Prot 2023_05
 
 The [Swiss-Prot analysis](identification_go/swissprot_2023_05/README.md)

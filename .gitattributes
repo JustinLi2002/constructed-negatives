@@ -1,2 +1,4 @@
 *.sh text eol=lf
 *.slurm text eol=lf
+# Preserve the original bytes for the metric sensitivity checksums on all platforms.
+identification_retarget/metric_sensitivity/** -text
